@@ -65,6 +65,7 @@ Pipeline ETL (demo) ──▶ Neon PostgreSQL ─┘         │
 * [🛡️ Fornecedores e assistente de IA](docs/fornecedores-e-ia.md)
 * [🔮 Previsão de demanda e pedido de compra](docs/previsao-de-demanda.md)
 * [🚀 Como executar localmente](docs/como-executar.md)
+* [🗺️ Planos futuros](docs/roadmap.md) e [histórico de mudanças](CHANGELOG.md)
 
 ## ⚡ Rodar localmente
 

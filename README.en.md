@@ -67,6 +67,7 @@ ETL pipeline (demo) ──▶ Neon Postgres ┘          │
 * [🛡️ Suppliers and AI assistant](docs/fornecedores-e-ia.md)
 * [🔮 Demand forecasting and purchase order](docs/previsao-de-demanda.md)
 * [🚀 Running locally](docs/como-executar.md)
+* [🗺️ Roadmap](docs/roadmap.md) and [changelog](CHANGELOG.md)
 
 ## ⚡ Run locally
 

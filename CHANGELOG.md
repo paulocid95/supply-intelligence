@@ -1,0 +1,67 @@
+# Histórico de mudanças
+
+Registro das mudanças do **Supply Intelligence**, da mais recente para a mais antiga. Cada item cita o commit
+correspondente. Planos futuros ficam em [docs/roadmap.md](docs/roadmap.md).
+
+## 2026-12-02
+
+### Página inicial
+- **Cursor-alvo no lugar do brilho que seguia o mouse** (`03ca36d`). Adaptação em JavaScript puro do componente
+  *TargetCursor* (React Bits): mira que gira e trava, com colchetes, sobre botões, cards de passo, tipos de dado e
+  o link do GitHub, com rótulos ("Ver detalhes", "Ligar"/"Desligar"). Só existe na página inicial e com mouse;
+  ao sair dela a seta normal volta. Código em `dashboard/inicio/efeitos.js`.
+
+## 2026-11-19
+
+### Visual
+- **Cor de destaque verde em vez do vermelho padrão do Streamlit** (`759eaf5`, `d61c840`): botões principais em
+  verde claro com texto escuro (`dashboard/estilo.py`) e `primaryColor` verde nos temas claro e escuro
+  (`.streamlit/config.toml`). O vermelho ficou só para o que é problema de verdade (🔴 Perigoso, crítico, ruptura).
+
+### Higienização (correções achadas com uma planilha realista de pet shop)
+- **Fornecedores com nome contido no outro** (`9438dbc`): "Mundo Pet" e "Mundo Pet Atacado" viram uma dúvida já
+  marcada como *Unir* (o usuário pode separar), uma pergunta por nome ligada ao nome principal do grupo. Antes
+  ficavam separados sem aviso e o fornecedor perigoso aparecia como 🟢 Bom.
+- **Categorias de outros ramos preservadas**: a tradução para categorias de eletrônicos só vale quando a maioria
+  dos produtos é de eletrônicos ("ACESSORIOS" não vira mais "Carregadores"). Grafias são unificadas e categorias
+  vazias são deduzidas pelos produtos da planilha que começam com a mesma palavra.
+- **Custo vence preço de venda** na escolha da coluna de preço.
+
+### Repositório
+- **Repositório renomeado** para `supply-intelligence` (`40eeca0`), com links, comando de clone e estrutura de
+  pastas atualizados.
+- **README enxuto** com GIF de demonstração, 6 prints, versão em inglês (`README.en.md`) e detalhes técnicos
+  em `docs/` (`4915197`).
+
+### Compras e previsão
+- **Pedido de compra em Excel** (`857a369`): tabela editável (incluir/quantidade) e arquivo com aba Resumo e uma
+  aba por fornecedor, com subtotais e totais em fórmulas e motivo de cada item. Também baixável pela aba Compras.
+- **Previsão de demanda** (`2753f7c`): calendário da loja detectado nos dados, competição por produto entre
+  Holt-Winters, Croston (SBA), média móvel semanal e ingênuo sazonal (WAPE semanal), faixa de 90%, confiança,
+  data de ruptura e quantidade sugerida pelo lote do fornecedor recomendado.
+- **Todas as ofertas por produto** (`1a1a7c6`), com fornecedores perigosos sinalizados e ícone 🚚💨 para o mais rápido.
+
+### Envio de planilha e IA
+- **Reserva no Groq** para o assistente (`565d272`, `7196913`), com contexto enxuto e indicação de quem respondeu.
+- **Painel com os dados do usuário** (`78bee52`): avisos de tabela faltando, aviso de privacidade da IA e
+  download dos dados higienizados.
+- **Tela de envio** (`c878274`) e **motor de higienização** (`7027686`): reconhecimento de abas e colunas,
+  correção de formatos, unificação de nomes, dúvidas para o usuário e relatório de tudo o que foi corrigido.
+
+## 2026-11-18
+- **Página inicial animada** (`2bca71c`) com entradas para demonstração, planilha de exemplo e envio.
+- **Planilha de exemplo bagunçada de propósito** (`333d42a`, `a05bb93`), com vendas simuladas.
+- **Datas da demonstração relativas a hoje** (`b040c6c`), para os dados nunca envelhecerem.
+
+## 2026-11-16 a 2026-11-17
+- **Ranking e risco de fornecedores** (`326ba7d`, `64067ba`, `38f53a5`): histórico de ocorrências, nota de 0 a 100,
+  classes 🟢/🟡/🔴 e uso da nota no simulador de compras e no assistente.
+- **Painel modernizado e responsivo** (`2850e79`, `f73ac11`, `ef11c31`).
+
+## 2026-11-10
+- Painel dividido em um módulo por aba, conexão centralizada em `db.py`, regras de estoque unificadas em
+  `regras_estoque.py`, suíte de testes com `pytest`, versões fixadas e Python 3.11+.
+- Limite de perguntas por sessão no assistente e erros técnicos escondidos da tela.
+
+## 2026-10-22
+- Exportação em Excel estilizada e conexão resiliente ao Neon (pool, keepalive, novas tentativas).

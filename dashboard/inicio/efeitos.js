@@ -62,7 +62,7 @@
   // (em telas de toque o cursor normal continua).
   function iniciarCursor() {
     const fino = matchMedia("(hover: hover) and (pointer: fine)");
-    const ALVOS = ".si-btn, .st-key-si_acoes button, .st-key-si_cta button, .si-passo, .si-fonte:not(.fixo), .si-rodape a";
+    const ALVOS = ".si-btn, .st-key-si_acoes button, .st-key-si_cta button, .si-passo, .si-fonte:not(.fixo), .si-rodape a, .si-vlink, .si-vcapa";
     const GIRO = 2, ENCAIXE = 0.2, TAMANHO = 36, CANTO = 12, ESPESSURA = 3, FOLGA = 6, PONTO = 4;
     const ANGULOS = [0, 90, 180, 270], QUARTO = Math.PI / 2;
 
@@ -210,6 +210,40 @@
     }
   }, true);
 
+  // ---------------- Vídeo de apresentação ----------------
+  // O selo "Veja o vídeo" do topo rola suavemente até a seção do vídeo
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest(".si-vlink");
+    if (!link) return;
+    e.preventDefault();
+    document.getElementById("si-video")?.scrollIntoView({ behavior: reduz ? "auto" : "smooth", block: "start" });
+  });
+
+  // Cria o <video> (o filtro do st.html não garante a tag): horizontal no computador, vertical no celular.
+  // A capa com o botão de play some quando o vídeo começa e volta quando ele termina.
+  function montarVideo(tela) {
+    const palco = tela.closest(".si-vpalco"), capa = palco.querySelector(".si-vcapa");
+    const vertical = matchMedia("(max-width: 700px)").matches;
+    palco.classList.toggle("vert", vertical);
+    const v = document.createElement("video");
+    v.src = vertical ? tela.dataset.v : tela.dataset.h;
+    v.poster = vertical ? tela.dataset.capaV : tela.dataset.capaH;
+    v.preload = "metadata";
+    v.playsInline = true;
+    v.setAttribute("playsinline", "");
+    tela.appendChild(v);
+    capa.addEventListener("click", () => {
+      v.controls = true;
+      palco.classList.add("tocando");
+      v.play().catch(() => {});
+    });
+    v.addEventListener("ended", () => {
+      v.controls = false;
+      palco.classList.remove("tocando");
+      capa.querySelector("b").textContent = "Assistir de novo";
+    });
+  }
+
   // ---------------- Revelar ao rolar ----------------
   const observador = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) { e.target.classList.add("vis"); observador.unobserve(e.target); }
@@ -347,6 +381,7 @@
       el.style.transitionDelay = (i % 4) * 90 + "ms"; observador.observe(el);
     });
     novos("[data-conta]").forEach(contar);
+    novos(".si-vtela").forEach(montarVideo);
 
     const passos = novos(".si-passo");
     passos.forEach((p) => {

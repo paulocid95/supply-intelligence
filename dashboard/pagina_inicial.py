@@ -82,7 +82,38 @@ HEROI_TEXTO = """
 """
 
 HEROI_SELOS = """
-<div class="si si-selos"><span>🔒 Seus dados ficam só na sua sessão</span><span>⚡ Resultado na hora</span><span>📱 Funciona no celular</span></div>
+<div class="si si-selos"><a class="si-vlink" href="#si-video" data-cursor-label="Ver vídeo">🎬 Veja o vídeo de 3 min</a><span>🔒 Seus dados ficam só na sua sessão</span><span>⚡ Resultado na hora</span><span>📱 Funciona no celular</span></div>
+"""
+
+# Vídeo de apresentação narrado (gerado em video-narrado/ e servido de static/video/ pelo static serving do
+# Streamlit). O <video> é criado pelo efeitos.js, que escolhe a versão horizontal ou a vertical (celular).
+PASTA_VIDEO = "app/static/video"
+VIDEO = f"""
+<div class="si">
+<section class="si-vsec" id="si-video">
+  <div class="si-rev">
+    <span class="si-tag"><span class="si-ponto"></span> Vídeo narrado · 3 minutos</span>
+    <h2>Entenda tudo <span class="si-grad">em 3 minutos</span></h2>
+    <p class="si-lead">Veja o que o Supply Intelligence faz com a sua planilha e como enviar a sua, passo a passo.</p>
+  </div>
+  <div class="si-vpalco si-rev">
+    <div class="si-balao b1">👀 Assista o vídeo para entender melhor!</div>
+    <div class="si-balao b2">⏱️ Só 3 minutos</div>
+    <div class="si-balao b3">🔊 Com narração</div>
+    <div class="si-balao b4">✨ Da bagunça à decisão de compra</div>
+    <div class="si-vbrilho"></div>
+    <div class="si-vmoldura">
+      <div class="si-vtela"
+        data-h="{PASTA_VIDEO}/supply-intelligence-horizontal.mp4" data-capa-h="{PASTA_VIDEO}/capa-horizontal.jpg"
+        data-v="{PASTA_VIDEO}/supply-intelligence-vertical.mp4" data-capa-v="{PASTA_VIDEO}/capa-vertical.jpg"></div>
+      <button class="si-vcapa" type="button" data-cursor-label="Assistir">
+        <span class="si-vplay"><span class="si-vtri"></span></span>
+        <span class="si-vtexto"><b>Assistir agora</b><small>3:11 · com narração</small></span>
+      </button>
+    </div>
+  </div>
+</section>
+</div>
 """
 
 HEROI_PAINEL = """
@@ -229,6 +260,7 @@ def renderizar() -> None:
     with painel:
         _html(HEROI_PAINEL)
 
+    _html(VIDEO)
     _html(SECOES)
     with st.container(key="si_cta", horizontal_alignment="center"):
         st.button("🚀 Abrir a demonstração", type="primary", on_click=_abrir_demonstracao, key="si_demo_final")

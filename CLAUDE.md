@@ -48,7 +48,8 @@ O `.venv` foi recriado depois que a pasta foi renomeada; se os atalhos `.exe` qu
 | Onde | O quê |
 | :--- | :--- |
 | `app.py` | Roteia pela query `?tela=`: (vazio) página inicial, `envio`, `meus_dados`, `painel` (demonstração) |
-| `dashboard/pagina_inicial.py` + `dashboard/inicio/` | Página inicial: HTML via `st.html`, `estilo.css` e `efeitos.js` (rede de partículas, cursor-alvo sempre branco, passos, antes/depois). O JS vai em base64 por causa do filtro do `st.html` |
+| `dashboard/pagina_inicial.py` + `dashboard/inicio/` | Página inicial: HTML via `st.html`, `estilo.css` e `efeitos.js` (rede de partículas, cursor-alvo sempre branco, seção do vídeo, passos, antes/depois). O JS vai em base64 por causa do filtro do `st.html`, e o CSS não pode ter nada parecido com tag HTML (ex.: `<angle>`), senão o filtro descarta o `<style>` inteiro |
+| `static/video/` | Vídeo narrado comprimido (horizontal e vertical) e capas, servidos em `/app/static/` (`enableStaticServing`). Para atualizar, recomprimir os MP4 de `video-narrado/out/` |
 | `dashboard/pagina_envio.py` | Tela de envio: reconhecimento, limites, dúvidas (Unir/Manter separados), relatório e o painel com os dados do usuário |
 | `dashboard/painel.py` + `dashboard/aba_*.py` | Painel com 7 abas; `estilo.py` tem o CSS do painel (botões verdes) |
 | `dashboard/pedido.py` | Editor e download do pedido de compra |

@@ -1,5 +1,9 @@
 # Cor de destaque do app (seleções, abas, caixas de marcação). Verde em vez do vermelho padrão,
 # que passa a impressão de erro. O tema claro usa um verde mais escuro para ser legível no fundo branco.
+[server]
+# Serve a pasta static/ (vídeo de apresentação da página inicial) em /app/static/
+enableStaticServing = true
+
 [theme.light]
 primaryColor = "#16a34a"
 

@@ -19,6 +19,11 @@ correspondente. Planos futuros ficam em [docs/roadmap.md](docs/roadmap.md).
   formatos horizontal e vertical.
 
 ### Página inicial
+- **Vídeo de apresentação na página inicial**: seção "Entenda tudo em 3 minutos" logo abaixo do topo, com o vídeo
+  narrado (horizontal no computador, vertical no celular), moldura com borda colorida girando, balões flutuantes
+  ("Assista o vídeo para entender melhor!") e botão de play pulsando. Selo "🎬 Veja o vídeo de 3 min" no topo rola
+  até a seção. Vídeos comprimidos (~22 MB cada) em `static/video/`, servidos pelo *static serving* do Streamlit
+  (`enableStaticServing` no `.streamlit/config.toml`).
 - **Cursor-alvo sempre branco** (`8944154`): deixou de ficar verde ao travar num elemento
   (`dashboard/inicio/efeitos.js`).
 - **Cursor-alvo no lugar do brilho que seguia o mouse** (`03ca36d`). Adaptação em JavaScript puro do componente

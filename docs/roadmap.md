@@ -41,6 +41,12 @@ absorve o domingo com só vendas online. Só vale a pena se surgir um usuário c
 Versão leve possível: se a planilha tiver coluna de canal, mostrar um gráfico de vendas por canal, mantendo a
 previsão pelo total.
 
+## 5. Vídeo na página inicial
+
+Quando o vídeo de apresentação (`video/`, em andamento) estiver pronto, colocá-lo na página inicial do app,
+tocando a versão vertical no celular e a horizontal no computador. Falta decidir onde hospedar os MP4 (o
+Streamlit Cloud não é bom para arquivos grandes; opções: GitHub Releases, YouTube não listado ou um CDN).
+
 ## Limites conhecidos (não são tarefas)
 
 - Datas especiais do ano (Natal, Black Friday) precisam de 1 a 2 anos de histórico para serem previstas.

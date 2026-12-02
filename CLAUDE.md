@@ -48,7 +48,7 @@ O `.venv` foi recriado depois que a pasta foi renomeada; se os atalhos `.exe` qu
 | Onde | O quê |
 | :--- | :--- |
 | `app.py` | Roteia pela query `?tela=`: (vazio) página inicial, `envio`, `meus_dados`, `painel` (demonstração) |
-| `dashboard/pagina_inicial.py` + `dashboard/inicio/` | Página inicial: HTML via `st.html`, `estilo.css` e `efeitos.js` (rede de partículas, cursor-alvo, passos, antes/depois). O JS vai em base64 por causa do filtro do `st.html` |
+| `dashboard/pagina_inicial.py` + `dashboard/inicio/` | Página inicial: HTML via `st.html`, `estilo.css` e `efeitos.js` (rede de partículas, cursor-alvo sempre branco, passos, antes/depois). O JS vai em base64 por causa do filtro do `st.html` |
 | `dashboard/pagina_envio.py` | Tela de envio: reconhecimento, limites, dúvidas (Unir/Manter separados), relatório e o painel com os dados do usuário |
 | `dashboard/painel.py` + `dashboard/aba_*.py` | Painel com 7 abas; `estilo.py` tem o CSS do painel (botões verdes) |
 | `dashboard/pedido.py` | Editor e download do pedido de compra |
@@ -61,6 +61,25 @@ O `.venv` foi recriado depois que a pasta foi renomeada; se os atalhos `.exe` qu
 | `pipeline_completo.py` e scripts `gerar_*`, `carregar_dados.py` | Pipeline ETL que carrega a demonstração no Neon |
 | `.streamlit/config.toml` | Cor de destaque verde (`[theme.light]` e `[theme.dark]`) |
 | `docs/` | Documentação detalhada e imagens do README |
+| `video/` | Vídeo de apresentação em Remotion (React → MP4), separado do app. Veja a seção abaixo |
+
+## Vídeo de apresentação (`video/`, em andamento)
+
+Vídeo para o site que mostra o que o app faz e como enviar a planilha, em duas versões: **Horizontal**
+1920 × 1080 (monitor e TV) e **Vertical** 1080 × 1920 (celular). Roteiro completo, cena a cena, em
+[video/roteiro.md](video/roteiro.md); estrutura do código e comandos em [video/README.md](video/README.md).
+
+- **Situação:** cenas 1 a 9 prontas (parte 1, "o que o software faz"). Faltam as cenas 10 a 14 (parte 2, "como
+  enviar a planilha"), a narração e a trilha. Tempos das cenas são provisórios até a narração existir.
+- **Decisões do autor:** Remotion; telas **redesenhadas** no estilo do app (não capturas), fiéis aos textos reais
+  do app (copiar rótulos do código); visual da página inicial (fundo de partículas, gradiente azul → roxo →
+  verde-água, fonte Inter); o **cursor-alvo branco** aparece clicando nos elementos; vermelho só para problemas.
+- **Narração:** o autor vai gerar a voz numa IA (ElevenLabs recomendado), um arquivo por cena
+  (`cena-01.mp3` …). Quando chegarem, cada cena passa a durar o tempo do seu áudio.
+- **Renderizar à vontade:** o autor não se importa com o uso de CPU; renderizar as prévias em resolução cheia.
+- **Conferir antes de mostrar:** gerar quadros soltos com `npx remotion still <Horizontal|Vertical> out/quadros/x.png
+  --frame=N --scale=0.5`, olhar as imagens nos dois formatos e só então renderizar o MP4 completo.
+- `video/node_modules/` e `video/out/` (vídeos e quadros de teste) ficam fora do Git.
 
 ## Decisões que não devem ser desfeitas sem conversar
 

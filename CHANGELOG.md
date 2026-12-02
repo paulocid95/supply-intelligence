@@ -5,7 +5,15 @@ correspondente. Planos futuros ficam em [docs/roadmap.md](docs/roadmap.md).
 
 ## 2026-12-02
 
+### Vídeo de apresentação (em andamento)
+- **Projeto Remotion em `video/`** com o roteiro de 14 cenas ([video/roteiro.md](video/roteiro.md)) e as cenas 1 a 9
+  prontas em 16:9 e 9:16: planilha bagunçada, virada com o logo, os seis recursos, higienização, saúde do estoque,
+  ranking de fornecedores, previsão de demanda, pedido de compra e assistente de IA (`47f6a09`, `212665f`,
+  `33fbc25` e o commit das cenas 7 a 9). Faltam as cenas de "como enviar a planilha", a narração e a trilha.
+
 ### Página inicial
+- **Cursor-alvo sempre branco** (`8944154`): deixou de ficar verde ao travar num elemento
+  (`dashboard/inicio/efeitos.js`).
 - **Cursor-alvo no lugar do brilho que seguia o mouse** (`03ca36d`). Adaptação em JavaScript puro do componente
   *TargetCursor* (React Bits): mira que gira e trava, com colchetes, sobre botões, cards de passo, tipos de dado e
   o link do GitHub, com rótulos ("Ver detalhes", "Ligar"/"Desligar"). Só existe na página inicial e com mouse;

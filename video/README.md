@@ -40,9 +40,15 @@ A pasta `out/` (vídeos e quadros de teste) não vai para o Git.
 | 7. Previsão de demanda | `Cena07Previsao.tsx` | 450 (15 s) | Pronta |
 | 8. Pedido de compra | `Cena08Pedido.tsx` | 330 (11 s) | Pronta |
 | 9. Assistente de IA | `Cena09Assistente.tsx` | 330 (11 s) | Pronta |
-| 10 a 14. Como enviar a planilha | — | — | A fazer (ver `roteiro.md`) |
+| 10. Transição (parte 2) | `Cena10Transicao.tsx` | 150 (5 s) | Pronta |
+| 11. Formato do arquivo | `Cena11Formato.tsx` | 330 (11 s) | Pronta |
+| 12. As quatro tabelas | `Cena12Tabelas.tsx` | 600 (20 s) | Pronta |
+| 13. Passo a passo no app | `Cena13Passos.tsx` | 540 (18 s) | Pronta |
+| 14. Privacidade e final | `Cena14Final.tsx` | 360 (12 s) | Pronta |
 
-Próximos passos: cenas 10 a 14; encaixar os áudios `cena-XX.mp3` (pasta `public/`, com `<Audio>` do Remotion) e
+Total provisório: 5.370 quadros (cerca de 2 min 59 s), com transições de 20 quadros entre as cenas.
+
+Próximos passos: encaixar os áudios `cena-XX.mp3` (pasta `public/`, com `<Audio>` do Remotion, um por cena) e
 ajustar cada duração e os marcos de tempo ao áudio; trilha de fundo opcional; render final das duas versões.
 
 ## Como as cenas são escritas

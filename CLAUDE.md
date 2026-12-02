@@ -69,8 +69,8 @@ Vídeo para o site que mostra o que o app faz e como enviar a planilha, em duas 
 1920 × 1080 (monitor e TV) e **Vertical** 1080 × 1920 (celular). Roteiro completo, cena a cena, em
 [video/roteiro.md](video/roteiro.md); estrutura do código e comandos em [video/README.md](video/README.md).
 
-- **Situação:** cenas 1 a 9 prontas (parte 1, "o que o software faz"). Faltam as cenas 10 a 14 (parte 2, "como
-  enviar a planilha"), a narração e a trilha. Tempos das cenas são provisórios até a narração existir.
+- **Situação:** as 14 cenas estão prontas (cerca de 3 min). Faltam a narração, a trilha de fundo (opcional) e o
+  render final. Os tempos das cenas são provisórios até a narração existir.
 - **Decisões do autor:** Remotion; telas **redesenhadas** no estilo do app (não capturas), fiéis aos textos reais
   do app (copiar rótulos do código); visual da página inicial (fundo de partículas, gradiente azul → roxo →
   verde-água, fonte Inter); o **cursor-alvo branco** aparece clicando nos elementos; vermelho só para problemas.

@@ -9,7 +9,10 @@ correspondente. Planos futuros ficam em [docs/roadmap.md](docs/roadmap.md).
 - **Projeto Remotion em `video/`** com o roteiro de 14 cenas ([video/roteiro.md](video/roteiro.md)) e as cenas 1 a 9
   prontas em 16:9 e 9:16: planilha bagunçada, virada com o logo, os seis recursos, higienização, saúde do estoque,
   ranking de fornecedores, previsão de demanda, pedido de compra e assistente de IA (`47f6a09`, `212665f`,
-  `33fbc25` e o commit das cenas 7 a 9). Faltam as cenas de "como enviar a planilha", a narração e a trilha.
+  `33fbc25` e o commit das cenas 7 a 9).
+- **Cenas 10 a 14** (parte 2, "como enviar a planilha"): formato do arquivo, as quatro tabelas e o que cada uma
+  libera, os quatro passos do app com a dica da planilha de exemplo, privacidade e tela final. Com isso as 14 cenas
+  estão prontas; faltam a narração e a trilha.
 
 ### Página inicial
 - **Cursor-alvo sempre branco** (`8944154`): deixou de ficar verde ao travar num elemento

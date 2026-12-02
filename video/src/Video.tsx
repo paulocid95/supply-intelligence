@@ -12,6 +12,11 @@ import {Cena06Fornecedores, DURACAO_CENA_06} from './cenas/Cena06Fornecedores';
 import {Cena07Previsao, DURACAO_CENA_07} from './cenas/Cena07Previsao';
 import {Cena08Pedido, DURACAO_CENA_08} from './cenas/Cena08Pedido';
 import {Cena09Assistente, DURACAO_CENA_09} from './cenas/Cena09Assistente';
+import {Cena10Transicao, DURACAO_CENA_10} from './cenas/Cena10Transicao';
+import {Cena11Formato, DURACAO_CENA_11} from './cenas/Cena11Formato';
+import {Cena12Tabelas, DURACAO_CENA_12} from './cenas/Cena12Tabelas';
+import {Cena13Passos, DURACAO_CENA_13} from './cenas/Cena13Passos';
+import {Cena14Final, DURACAO_CENA_14} from './cenas/Cena14Final';
 import {Fundo} from './componentes/Fundo';
 import {cor, fonte} from './tema';
 
@@ -28,6 +33,11 @@ const CENAS: {Cena: React.FC; duracao: number; transicao: boolean}[] = [
   {Cena: Cena07Previsao, duracao: DURACAO_CENA_07, transicao: true},
   {Cena: Cena08Pedido, duracao: DURACAO_CENA_08, transicao: true},
   {Cena: Cena09Assistente, duracao: DURACAO_CENA_09, transicao: true},
+  {Cena: Cena10Transicao, duracao: DURACAO_CENA_10, transicao: true},
+  {Cena: Cena11Formato, duracao: DURACAO_CENA_11, transicao: true},
+  {Cena: Cena12Tabelas, duracao: DURACAO_CENA_12, transicao: true},
+  {Cena: Cena13Passos, duracao: DURACAO_CENA_13, transicao: true},
+  {Cena: Cena14Final, duracao: DURACAO_CENA_14, transicao: true},
 ];
 
 export const DURACAO_TOTAL = CENAS.reduce((s, c) => s + c.duracao - (c.transicao ? TRANSICAO : 0), 0);

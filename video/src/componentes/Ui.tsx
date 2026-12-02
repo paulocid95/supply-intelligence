@@ -27,7 +27,7 @@ export const Cabecalho: React.FC<{
         border: `1px solid ${corDestaque}55`, background: `${corDestaque}14`, color: corDestaque, fontSize: 26 * u, fontWeight: 700,
       }}>
         <Icone size={28 * u} color={corDestaque} strokeWidth={2} />
-        <span style={{opacity: 0.7}}>{numero}</span>
+        {numero && <span style={{opacity: 0.7}}>{numero}</span>}
         {rotulo}
       </div>
       <div style={{

@@ -196,10 +196,12 @@ partículas se reorganiza em linhas, como uma grade de planilha.
 
 ---
 
-## Pendências antes de animar
+## Pendências
 
+- [x] Animar as 14 cenas (feito; os tempos são provisórios).
+- [x] Decidir capturas reais ou telas redesenhadas: **redesenhadas**, fiéis aos textos do app.
 - [ ] Aprovar ou ajustar o texto da narração.
 - [ ] Escolher a voz e gerar os 14 arquivos `cena-XX.mp3`.
+- [ ] Encaixar os áudios e ajustar o tempo de cada cena.
 - [ ] Escolher uma trilha de fundo livre de direitos (opcional).
-- [ ] Decidir se as cenas de interface usam recortes reais do app (capturas de tela) ou telas redesenhadas
-      no estilo do app.
+- [ ] Render final das duas versões.

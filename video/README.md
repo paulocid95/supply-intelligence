@@ -20,7 +20,7 @@ npm run checar               # confere os tipos do TypeScript
 | `src/Root.tsx` | As duas composições (Horizontal e Vertical) |
 | `src/Video.tsx` | Ordem das cenas e transições; o fundo fica por baixo de todas |
 | `src/cenas/` | Uma cena por arquivo, com a duração em quadros (30 por segundo) |
-| `src/componentes/` | Fundo de partículas, cursor-alvo e textos animados |
+| `src/componentes/` | Fundo de partículas, cursor-alvo, textos animados e peças de interface (cabeçalho, painel, etiqueta) |
 | `src/tema.ts` | Cores, gradientes e fonte (iguais aos da página inicial do app) |
 | `src/util.ts` | Formato (vertical ou horizontal), molas e trajetos |
 

@@ -6,27 +6,36 @@ import {AbsoluteFill} from 'remotion';
 import {Cena01Problema, DURACAO_CENA_01} from './cenas/Cena01Problema';
 import {Cena02Virada, DURACAO_CENA_02} from './cenas/Cena02Virada';
 import {Cena03Recursos, DURACAO_CENA_03} from './cenas/Cena03Recursos';
+import {Cena04Higienizacao, DURACAO_CENA_04} from './cenas/Cena04Higienizacao';
+import {Cena05Estoque, DURACAO_CENA_05} from './cenas/Cena05Estoque';
+import {Cena06Fornecedores, DURACAO_CENA_06} from './cenas/Cena06Fornecedores';
 import {Fundo} from './componentes/Fundo';
 import {cor, fonte} from './tema';
 
 const TRANSICAO = 20;
 
-export const DURACAO_TOTAL = DURACAO_CENA_01 + DURACAO_CENA_02 + DURACAO_CENA_03 - TRANSICAO;
+// Cada cena e se ela entra com transição (fade) a partir da anterior. A cena 2 emenda direto no clarão da cena 1.
+const CENAS: {Cena: React.FC; duracao: number; transicao: boolean}[] = [
+  {Cena: Cena01Problema, duracao: DURACAO_CENA_01, transicao: false},
+  {Cena: Cena02Virada, duracao: DURACAO_CENA_02, transicao: false},
+  {Cena: Cena03Recursos, duracao: DURACAO_CENA_03, transicao: true},
+  {Cena: Cena04Higienizacao, duracao: DURACAO_CENA_04, transicao: true},
+  {Cena: Cena05Estoque, duracao: DURACAO_CENA_05, transicao: true},
+  {Cena: Cena06Fornecedores, duracao: DURACAO_CENA_06, transicao: true},
+];
+
+export const DURACAO_TOTAL = CENAS.reduce((s, c) => s + c.duracao - (c.transicao ? TRANSICAO : 0), 0);
 
 export const Video: React.FC = () => (
   <AbsoluteFill style={{fontFamily: fonte, color: cor.texto}}>
     <Fundo />
     <TransitionSeries>
-      <TransitionSeries.Sequence durationInFrames={DURACAO_CENA_01}>
-        <Cena01Problema />
-      </TransitionSeries.Sequence>
-      <TransitionSeries.Sequence durationInFrames={DURACAO_CENA_02}>
-        <Cena02Virada />
-      </TransitionSeries.Sequence>
-      <TransitionSeries.Transition presentation={fade()} timing={linearTiming({durationInFrames: TRANSICAO})} />
-      <TransitionSeries.Sequence durationInFrames={DURACAO_CENA_03}>
-        <Cena03Recursos />
-      </TransitionSeries.Sequence>
+      {CENAS.flatMap(({Cena, duracao, transicao}, i) => [
+        ...(transicao ? [<TransitionSeries.Transition key={`t${i}`} presentation={fade()} timing={linearTiming({durationInFrames: TRANSICAO})} />] : []),
+        <TransitionSeries.Sequence key={`c${i}`} durationInFrames={duracao}>
+          <Cena />
+        </TransitionSeries.Sequence>,
+      ])}
     </TransitionSeries>
   </AbsoluteFill>
 );

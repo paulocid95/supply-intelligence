@@ -25,6 +25,16 @@ export const mola = (frame: number, fps: number, inicio: number, config: ConfigM
 export const pulso = (frame: number, fps: number, inicio: number, fim: number, config: ConfigMola = {}) =>
   mola(frame, fps, inicio, config) - mola(frame, fps, fim, config);
 
+/**
+ * Trecho de uma cena que entra no quadro `inicio` e sai até o quadro `fim`.
+ * `v` é a visibilidade (0 a 1), `e` a entrada e `s` a saída, para montar o movimento.
+ */
+export const fase = (frame: number, fps: number, inicio: number, fim: number) => {
+  const e = mola(frame, fps, inicio, {damping: 16, stiffness: 120});
+  const s = entre(frame, fim - 12, fim);
+  return {v: e * (1 - s), e, s};
+};
+
 export type Ponto = {f: number; x: number; y: number};
 
 /** Posição num trajeto com pontos de passagem, com aceleração e freada em cada trecho. */

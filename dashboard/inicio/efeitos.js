@@ -63,7 +63,6 @@
   function iniciarCursor() {
     const fino = matchMedia("(hover: hover) and (pointer: fine)");
     const ALVOS = ".si-btn, .st-key-si_acoes button, .st-key-si_cta button, .si-passo, .si-fonte:not(.fixo), .si-rodape a";
-    const COR = "#ffffff", COR_ALVO = "#5be0b0";
     const GIRO = 2, ENCAIXE = 0.2, TAMANHO = 36, CANTO = 12, ESPESSURA = 3, FOLGA = 6, PONTO = 4;
     const ANGULOS = [0, 90, 180, 270], QUARTO = Math.PI / 2;
 
@@ -94,7 +93,7 @@
     const m = () => ({ x: 0, v: 0 });
     const cx = m(), cy = m(), meiaL = m(), meiaA = m(), raio = m(), giro = m(), trava = m(), aperto = m(), presenca = m();
     const ptr = { x: 0, y: 0, dentro: false, visto: false, apertado: false };
-    let alvo = null, raioAlvo = 0, quarto = 0, velGiro = 0, raf = 0, ultimo = 0, ultimoRotulo = "", ultimaCor = "";
+    let alvo = null, raioAlvo = 0, quarto = 0, velGiro = 0, raf = 0, ultimo = 0, ultimoRotulo = "";
 
     const naPagina = () => fino.matches && !!document.getElementById("si-fundo");
     const atualizarSeta = () => {
@@ -164,9 +163,6 @@
       rotulo.style.transform = `translate3d(${esq.toFixed(2)}px, ${(topo - 8).toFixed(2)}px, 0) translateY(-100%) translateY(${((1 - mostra) * 4).toFixed(2)}px)`;
       rotulo.style.opacity = mostra.toFixed(3);
 
-      const mistura = Math.round(Math.max(0, Math.min(1, trava.x)) * 100);
-      const cor = mistura ? `color-mix(in oklab, ${COR_ALVO} ${mistura}%, ${COR})` : COR;
-      if (cor !== ultimaCor) { raiz.style.setProperty("--si-cursor-cor", cor); ultimaCor = cor; }
       raiz.style.opacity = Math.max(0, Math.min(1, presenca.x)).toFixed(3);
 
       const parado = !ptr.dentro && presenca.x < 0.002 && Math.abs(presenca.v) < 0.002 && Math.abs(trava.x) < 0.002 && Math.abs(aperto.x) < 0.002;

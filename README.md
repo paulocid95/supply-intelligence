@@ -17,6 +17,10 @@
 
 ### 🚀 [Abrir a demonstração ao vivo](https://estoque-dashboard-live.streamlit.app)
 
+<a href="static/video/supply-intelligence-horizontal.mp4"><img src="static/video/capa-horizontal.jpg" alt="Vídeo de apresentação do Supply Intelligence" width="720"></a>
+
+**▶ [Assista ao vídeo de apresentação](static/video/supply-intelligence-horizontal.mp4)** (3 min, narrado) · [versão vertical para celular](static/video/supply-intelligence-vertical.mp4)
+
 ![Demonstração: enviar planilha, ver a análise, prever a demanda e baixar o pedido de compra](docs/img/demonstracao.gif)
 
 ---
@@ -57,6 +61,7 @@ Pipeline ETL (demo) ──▶ Neon PostgreSQL ─┘         │
 * **Regras de negócio isoladas e testadas:** estoque, fornecedores, previsão e pedido ficam em módulos sem acesso ao banco, cobertos por mais de 200 testes com `pytest`.
 * **IA resiliente:** cascata de modelos do Gemini com tempo limite, reserva no Groq com contexto enxuto, limite de perguntas por sessão e erros sem expor dados.
 * **Interface:** Streamlit com CSS próprio, tema claro/escuro, layout para celular e gráficos Plotly.
+* **Vídeo de apresentação:** feito em código com Remotion (React → MP4), nos formatos 16:9 e 9:16, com narração por voz neural, trilha composta em Python e animações sincronizadas com a fala. [Como foi feito](video-narrado/README.md)
 
 ## 📚 Documentação
 
@@ -65,6 +70,7 @@ Pipeline ETL (demo) ──▶ Neon PostgreSQL ─┘         │
 * [🛡️ Fornecedores e assistente de IA](docs/fornecedores-e-ia.md)
 * [🔮 Previsão de demanda e pedido de compra](docs/previsao-de-demanda.md)
 * [🚀 Como executar localmente](docs/como-executar.md)
+* [🎬 Vídeo de apresentação](video-narrado/README.md): roteiro, narração, trilha e render
 * [🗺️ Planos futuros](docs/roadmap.md) e [histórico de mudanças](CHANGELOG.md)
 
 ## ⚡ Rodar localmente

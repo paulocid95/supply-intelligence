@@ -19,6 +19,10 @@
 
 ### 🚀 [Open the live demo](https://estoque-dashboard-live.streamlit.app)
 
+<a href="static/video/supply-intelligence-horizontal.mp4"><img src="static/video/capa-horizontal.jpg" alt="Supply Intelligence presentation video" width="720"></a>
+
+**▶ [Watch the presentation video](static/video/supply-intelligence-horizontal.mp4)** (3 min, narrated in Portuguese) · [vertical version for phones](static/video/supply-intelligence-vertical.mp4)
+
 ![Demo: upload a spreadsheet, see the analysis, forecast demand and download the purchase order](docs/img/demonstracao.gif)
 
 ---
@@ -59,6 +63,7 @@ ETL pipeline (demo) ──▶ Neon Postgres ┘          │
 * **Isolated, tested business rules:** inventory, supplier, forecasting and purchase-order logic live in modules with no database access, covered by more than 200 `pytest` tests.
 * **Resilient AI:** cascade of Gemini models with timeouts, Groq fallback with a compact context, per-session question limit and error messages that never expose data.
 * **Interface:** Streamlit with custom CSS, light/dark theme, mobile layout and Plotly charts.
+* **Presentation video:** made in code with Remotion (React → MP4) in 16:9 and 9:16, with neural-voice narration, a soundtrack composed in Python and animations synced to the speech. [How it was made](video-narrado/README.md)
 
 ## 📚 Documentation (in Portuguese)
 
@@ -67,6 +72,7 @@ ETL pipeline (demo) ──▶ Neon Postgres ┘          │
 * [🛡️ Suppliers and AI assistant](docs/fornecedores-e-ia.md)
 * [🔮 Demand forecasting and purchase order](docs/previsao-de-demanda.md)
 * [🚀 Running locally](docs/como-executar.md)
+* [🎬 Presentation video](video-narrado/README.md): script, narration, soundtrack and rendering
 * [🗺️ Roadmap](docs/roadmap.md) and [changelog](CHANGELOG.md)
 
 ## ⚡ Run locally

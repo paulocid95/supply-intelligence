@@ -1,0 +1,191 @@
+{
+ "texto": "Ele limpa e padroniza seus dados, mostra a saúde do estoque, ranqueia seus fornecedores, prevê a demanda de cada produto, monta o pedido de compra e ainda tem um assistente de inteligência artificial para tirar suas dúvidas.",
+ "fala": 12.588,
+ "palavras": [
+  {
+   "palavra": "Ele",
+   "inicio": 0.05,
+   "fim": 0.25
+  },
+  {
+   "palavra": "limpa",
+   "inicio": 0.25,
+   "fim": 0.637
+  },
+  {
+   "palavra": "e",
+   "inicio": 0.637,
+   "fim": 0.688
+  },
+  {
+   "palavra": "padroniza",
+   "inicio": 0.688,
+   "fim": 1.25
+  },
+  {
+   "palavra": "seus",
+   "inicio": 1.25,
+   "fim": 1.488
+  },
+  {
+   "palavra": "dados",
+   "inicio": 1.488,
+   "fim": 2.0
+  },
+  {
+   "palavra": "mostra",
+   "inicio": 2.175,
+   "fim": 2.537
+  },
+  {
+   "palavra": "a",
+   "inicio": 2.538,
+   "fim": 2.562
+  },
+  {
+   "palavra": "saúde",
+   "inicio": 2.562,
+   "fim": 3.05
+  },
+  {
+   "palavra": "do",
+   "inicio": 3.05,
+   "fim": 3.125
+  },
+  {
+   "palavra": "estoque",
+   "inicio": 3.125,
+   "fim": 3.65
+  },
+  {
+   "palavra": "ranqueia",
+   "inicio": 3.862,
+   "fim": 4.3
+  },
+  {
+   "palavra": "seus",
+   "inicio": 4.3,
+   "fim": 4.525
+  },
+  {
+   "palavra": "fornecedores",
+   "inicio": 4.525,
+   "fim": 5.338
+  },
+  {
+   "palavra": "prevê",
+   "inicio": 5.5,
+   "fim": 5.825
+  },
+  {
+   "palavra": "a",
+   "inicio": 5.825,
+   "fim": 5.913
+  },
+  {
+   "palavra": "demanda",
+   "inicio": 5.912,
+   "fim": 6.262
+  },
+  {
+   "palavra": "de",
+   "inicio": 6.263,
+   "fim": 6.35
+  },
+  {
+   "palavra": "cada",
+   "inicio": 6.35,
+   "fim": 6.537
+  },
+  {
+   "palavra": "produto",
+   "inicio": 6.537,
+   "fim": 7.075
+  },
+  {
+   "palavra": "monta",
+   "inicio": 7.275,
+   "fim": 7.562
+  },
+  {
+   "palavra": "o",
+   "inicio": 7.562,
+   "fim": 7.6
+  },
+  {
+   "palavra": "pedido",
+   "inicio": 7.6,
+   "fim": 7.938
+  },
+  {
+   "palavra": "de",
+   "inicio": 7.938,
+   "fim": 8.05
+  },
+  {
+   "palavra": "compra",
+   "inicio": 8.05,
+   "fim": 8.575
+  },
+  {
+   "palavra": "e",
+   "inicio": 8.575,
+   "fim": 8.662
+  },
+  {
+   "palavra": "ainda",
+   "inicio": 8.662,
+   "fim": 9.0
+  },
+  {
+   "palavra": "tem",
+   "inicio": 9.0,
+   "fim": 9.2
+  },
+  {
+   "palavra": "um",
+   "inicio": 9.2,
+   "fim": 9.262
+  },
+  {
+   "palavra": "assistente",
+   "inicio": 9.262,
+   "fim": 9.912
+  },
+  {
+   "palavra": "de",
+   "inicio": 9.912,
+   "fim": 9.987
+  },
+  {
+   "palavra": "inteligência",
+   "inicio": 9.988,
+   "fim": 10.6
+  },
+  {
+   "palavra": "artificial",
+   "inicio": 10.6,
+   "fim": 11.287
+  },
+  {
+   "palavra": "para",
+   "inicio": 11.287,
+   "fim": 11.463
+  },
+  {
+   "palavra": "tirar",
+   "inicio": 11.463,
+   "fim": 11.75
+  },
+  {
+   "palavra": "suas",
+   "inicio": 11.75,
+   "fim": 12.025
+  },
+  {
+   "palavra": "dúvidas",
+   "inicio": 12.025,
+   "fim": 12.588
+  }
+ ]
+}

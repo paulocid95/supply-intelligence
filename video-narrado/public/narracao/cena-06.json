@@ -1,0 +1,261 @@
+{
+ "texto": "Depois, os fornecedores. Cada um recebe uma nota de zero a cem, que combina preço, prazo, lote mínimo e confiabilidade, com base no histórico de atrasos, defeitos e até processos. Eles são classificados como bom, médio ou perigoso. E um fornecedor perigoso nunca é recomendado, mesmo quando é o mais barato.",
+ "fala": 20.188,
+ "palavras": [
+  {
+   "palavra": "Depois",
+   "inicio": 0.05,
+   "fim": 0.688
+  },
+  {
+   "palavra": "os",
+   "inicio": 0.938,
+   "fim": 1.087
+  },
+  {
+   "palavra": "fornecedores",
+   "inicio": 1.087,
+   "fim": 2.188
+  },
+  {
+   "palavra": "Cada",
+   "inicio": 2.55,
+   "fim": 2.787
+  },
+  {
+   "palavra": "um",
+   "inicio": 2.788,
+   "fim": 2.85
+  },
+  {
+   "palavra": "recebe",
+   "inicio": 2.85,
+   "fim": 3.25
+  },
+  {
+   "palavra": "uma",
+   "inicio": 3.25,
+   "fim": 3.362
+  },
+  {
+   "palavra": "nota",
+   "inicio": 3.362,
+   "fim": 3.65
+  },
+  {
+   "palavra": "de",
+   "inicio": 3.65,
+   "fim": 3.75
+  },
+  {
+   "palavra": "zero",
+   "inicio": 3.75,
+   "fim": 4.1
+  },
+  {
+   "palavra": "a",
+   "inicio": 4.1,
+   "fim": 4.137
+  },
+  {
+   "palavra": "cem",
+   "inicio": 4.138,
+   "fim": 4.525
+  },
+  {
+   "palavra": "que",
+   "inicio": 4.65,
+   "fim": 4.725
+  },
+  {
+   "palavra": "combina",
+   "inicio": 4.725,
+   "fim": 5.125
+  },
+  {
+   "palavra": "preço",
+   "inicio": 5.125,
+   "fim": 5.612
+  },
+  {
+   "palavra": "prazo",
+   "inicio": 5.725,
+   "fim": 6.188
+  },
+  {
+   "palavra": "lote",
+   "inicio": 6.35,
+   "fim": 6.725
+  },
+  {
+   "palavra": "mínimo",
+   "inicio": 6.725,
+   "fim": 7.2
+  },
+  {
+   "palavra": "e",
+   "inicio": 7.2,
+   "fim": 7.237
+  },
+  {
+   "palavra": "confiabilidade",
+   "inicio": 7.237,
+   "fim": 8.188
+  },
+  {
+   "palavra": "com",
+   "inicio": 8.375,
+   "fim": 8.537
+  },
+  {
+   "palavra": "base",
+   "inicio": 8.537,
+   "fim": 8.938
+  },
+  {
+   "palavra": "no",
+   "inicio": 8.938,
+   "fim": 9.012
+  },
+  {
+   "palavra": "histórico",
+   "inicio": 9.012,
+   "fim": 9.487
+  },
+  {
+   "palavra": "de",
+   "inicio": 9.488,
+   "fim": 9.55
+  },
+  {
+   "palavra": "atrasos",
+   "inicio": 9.55,
+   "fim": 10.138
+  },
+  {
+   "palavra": "defeitos",
+   "inicio": 10.287,
+   "fim": 10.912
+  },
+  {
+   "palavra": "e",
+   "inicio": 10.912,
+   "fim": 11.025
+  },
+  {
+   "palavra": "até",
+   "inicio": 11.025,
+   "fim": 11.225
+  },
+  {
+   "palavra": "processos",
+   "inicio": 11.225,
+   "fim": 11.987
+  },
+  {
+   "palavra": "Eles",
+   "inicio": 12.325,
+   "fim": 12.55
+  },
+  {
+   "palavra": "são",
+   "inicio": 12.55,
+   "fim": 12.688
+  },
+  {
+   "palavra": "classificados",
+   "inicio": 12.688,
+   "fim": 13.375
+  },
+  {
+   "palavra": "como",
+   "inicio": 13.375,
+   "fim": 13.613
+  },
+  {
+   "palavra": "bom",
+   "inicio": 13.613,
+   "fim": 13.975
+  },
+  {
+   "palavra": "médio",
+   "inicio": 14.225,
+   "fim": 14.737
+  },
+  {
+   "palavra": "ou",
+   "inicio": 14.738,
+   "fim": 14.863
+  },
+  {
+   "palavra": "perigoso",
+   "inicio": 14.863,
+   "fim": 15.538
+  },
+  {
+   "palavra": "E",
+   "inicio": 15.875,
+   "fim": 15.988
+  },
+  {
+   "palavra": "um",
+   "inicio": 15.988,
+   "fim": 16.05
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 16.05,
+   "fim": 16.675
+  },
+  {
+   "palavra": "perigoso",
+   "inicio": 16.675,
+   "fim": 17.275
+  },
+  {
+   "palavra": "nunca",
+   "inicio": 17.275,
+   "fim": 17.775
+  },
+  {
+   "palavra": "é",
+   "inicio": 17.775,
+   "fim": 17.837
+  },
+  {
+   "palavra": "recomendado",
+   "inicio": 17.837,
+   "fim": 18.587
+  },
+  {
+   "palavra": "mesmo",
+   "inicio": 18.837,
+   "fim": 19.212
+  },
+  {
+   "palavra": "quando",
+   "inicio": 19.212,
+   "fim": 19.462
+  },
+  {
+   "palavra": "é",
+   "inicio": 19.462,
+   "fim": 19.525
+  },
+  {
+   "palavra": "o",
+   "inicio": 19.525,
+   "fim": 19.55
+  },
+  {
+   "palavra": "mais",
+   "inicio": 19.55,
+   "fim": 19.713
+  },
+  {
+   "palavra": "barato",
+   "inicio": 19.712,
+   "fim": 20.188
+  }
+ ]
+}

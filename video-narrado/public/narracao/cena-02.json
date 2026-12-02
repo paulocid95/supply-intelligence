@@ -1,0 +1,126 @@
+{
+ "texto": "Com o Supply Intelligence, você envia o arquivo do jeito que ele sai do seu sistema, e ele vira decisão de compra em segundos.",
+ "fala": 6.913,
+ "palavras": [
+  {
+   "palavra": "Com",
+   "inicio": 0.05,
+   "fim": 0.188
+  },
+  {
+   "palavra": "o",
+   "inicio": 0.188,
+   "fim": 0.237
+  },
+  {
+   "palavra": "Supply",
+   "inicio": 0.237,
+   "fim": 0.712
+  },
+  {
+   "palavra": "Intelligence",
+   "inicio": 0.713,
+   "fim": 1.525
+  },
+  {
+   "palavra": "você",
+   "inicio": 1.75,
+   "fim": 1.938
+  },
+  {
+   "palavra": "envia",
+   "inicio": 1.938,
+   "fim": 2.388
+  },
+  {
+   "palavra": "o",
+   "inicio": 2.388,
+   "fim": 2.425
+  },
+  {
+   "palavra": "arquivo",
+   "inicio": 2.425,
+   "fim": 2.825
+  },
+  {
+   "palavra": "do",
+   "inicio": 2.825,
+   "fim": 2.913
+  },
+  {
+   "palavra": "jeito",
+   "inicio": 2.913,
+   "fim": 3.288
+  },
+  {
+   "palavra": "que",
+   "inicio": 3.288,
+   "fim": 3.35
+  },
+  {
+   "palavra": "ele",
+   "inicio": 3.35,
+   "fim": 3.45
+  },
+  {
+   "palavra": "sai",
+   "inicio": 3.45,
+   "fim": 3.688
+  },
+  {
+   "palavra": "do",
+   "inicio": 3.688,
+   "fim": 3.75
+  },
+  {
+   "palavra": "seu",
+   "inicio": 3.75,
+   "fim": 3.925
+  },
+  {
+   "palavra": "sistema",
+   "inicio": 3.925,
+   "fim": 4.462
+  },
+  {
+   "palavra": "e",
+   "inicio": 4.638,
+   "fim": 4.7
+  },
+  {
+   "palavra": "ele",
+   "inicio": 4.7,
+   "fim": 4.913
+  },
+  {
+   "palavra": "vira",
+   "inicio": 4.912,
+   "fim": 5.25
+  },
+  {
+   "palavra": "decisão",
+   "inicio": 5.263,
+   "fim": 5.8
+  },
+  {
+   "palavra": "de",
+   "inicio": 5.8,
+   "fim": 5.912
+  },
+  {
+   "palavra": "compra",
+   "inicio": 5.912,
+   "fim": 6.188
+  },
+  {
+   "palavra": "em",
+   "inicio": 6.188,
+   "fim": 6.263
+  },
+  {
+   "palavra": "segundos",
+   "inicio": 6.263,
+   "fim": 6.913
+  }
+ ]
+}

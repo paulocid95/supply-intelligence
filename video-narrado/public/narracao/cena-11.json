@@ -1,0 +1,166 @@
+{
+ "texto": "Você pode enviar um Excel com várias abas ou arquivos CSV separados, de até cinco megabytes e dez mil linhas cada. E os nomes das colunas não precisam ser iguais aos nossos.",
+ "fala": 10.962,
+ "palavras": [
+  {
+   "palavra": "Você",
+   "inicio": 0.05,
+   "fim": 0.263
+  },
+  {
+   "palavra": "pode",
+   "inicio": 0.263,
+   "fim": 0.512
+  },
+  {
+   "palavra": "enviar",
+   "inicio": 0.512,
+   "fim": 0.85
+  },
+  {
+   "palavra": "um",
+   "inicio": 0.85,
+   "fim": 0.95
+  },
+  {
+   "palavra": "Excel",
+   "inicio": 0.95,
+   "fim": 1.375
+  },
+  {
+   "palavra": "com",
+   "inicio": 1.375,
+   "fim": 1.55
+  },
+  {
+   "palavra": "várias",
+   "inicio": 1.55,
+   "fim": 1.863
+  },
+  {
+   "palavra": "abas",
+   "inicio": 1.863,
+   "fim": 2.263
+  },
+  {
+   "palavra": "ou",
+   "inicio": 2.263,
+   "fim": 2.463
+  },
+  {
+   "palavra": "arquivos",
+   "inicio": 2.462,
+   "fim": 2.938
+  },
+  {
+   "palavra": "CSV",
+   "inicio": 2.938,
+   "fim": 3.5
+  },
+  {
+   "palavra": "separados",
+   "inicio": 3.5,
+   "fim": 4.225
+  },
+  {
+   "palavra": "de",
+   "inicio": 4.438,
+   "fim": 4.487
+  },
+  {
+   "palavra": "até",
+   "inicio": 4.487,
+   "fim": 4.712
+  },
+  {
+   "palavra": "cinco",
+   "inicio": 4.713,
+   "fim": 5.163
+  },
+  {
+   "palavra": "megabytes",
+   "inicio": 5.162,
+   "fim": 5.825
+  },
+  {
+   "palavra": "e",
+   "inicio": 5.825,
+   "fim": 5.987
+  },
+  {
+   "palavra": "dez",
+   "inicio": 5.987,
+   "fim": 6.337
+  },
+  {
+   "palavra": "mil",
+   "inicio": 6.338,
+   "fim": 6.525
+  },
+  {
+   "palavra": "linhas",
+   "inicio": 6.525,
+   "fim": 6.838
+  },
+  {
+   "palavra": "cada",
+   "inicio": 6.838,
+   "fim": 7.225
+  },
+  {
+   "palavra": "E",
+   "inicio": 7.562,
+   "fim": 7.675
+  },
+  {
+   "palavra": "os",
+   "inicio": 7.675,
+   "fim": 7.787
+  },
+  {
+   "palavra": "nomes",
+   "inicio": 7.787,
+   "fim": 8.125
+  },
+  {
+   "palavra": "das",
+   "inicio": 8.125,
+   "fim": 8.312
+  },
+  {
+   "palavra": "colunas",
+   "inicio": 8.312,
+   "fim": 8.85
+  },
+  {
+   "palavra": "não",
+   "inicio": 8.85,
+   "fim": 9.037
+  },
+  {
+   "palavra": "precisam",
+   "inicio": 9.037,
+   "fim": 9.575
+  },
+  {
+   "palavra": "ser",
+   "inicio": 9.575,
+   "fim": 9.762
+  },
+  {
+   "palavra": "iguais",
+   "inicio": 9.762,
+   "fim": 10.175
+  },
+  {
+   "palavra": "aos",
+   "inicio": 10.175,
+   "fim": 10.388
+  },
+  {
+   "palavra": "nossos",
+   "inicio": 10.387,
+   "fim": 10.962
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "supply-intelligence-video-narrado",
+  "private": true,
+  "description": "Vídeo de apresentação do Supply Intelligence com narração e trilha, feito com Remotion (16:9 e 9:16)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render:horizontal": "remotion render Horizontal out/supply-intelligence-narrado-horizontal.mp4",
+    "render:vertical": "remotion render Vertical out/supply-intelligence-narrado-vertical.mp4",
+    "checar": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "lucide-react": "1.86.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  }
+}

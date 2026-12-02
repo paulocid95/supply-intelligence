@@ -1,0 +1,191 @@
+{
+ "texto": "Com o histórico de vendas, ele prevê a demanda de cada produto. Quatro modelos de previsão competem entre si, e vence o que mais acerta. Assim você sabe quando cada produto vai acabar e quanto precisa comprar.",
+ "fala": 12.488,
+ "palavras": [
+  {
+   "palavra": "Com",
+   "inicio": 0.05,
+   "fim": 0.188
+  },
+  {
+   "palavra": "o",
+   "inicio": 0.188,
+   "fim": 0.237
+  },
+  {
+   "palavra": "histórico",
+   "inicio": 0.237,
+   "fim": 0.8
+  },
+  {
+   "palavra": "de",
+   "inicio": 0.8,
+   "fim": 0.9
+  },
+  {
+   "palavra": "vendas",
+   "inicio": 0.9,
+   "fim": 1.375
+  },
+  {
+   "palavra": "ele",
+   "inicio": 1.6,
+   "fim": 1.725
+  },
+  {
+   "palavra": "prevê",
+   "inicio": 1.725,
+   "fim": 2.138
+  },
+  {
+   "palavra": "a",
+   "inicio": 2.138,
+   "fim": 2.2
+  },
+  {
+   "palavra": "demanda",
+   "inicio": 2.2,
+   "fim": 2.638
+  },
+  {
+   "palavra": "de",
+   "inicio": 2.638,
+   "fim": 2.763
+  },
+  {
+   "palavra": "cada",
+   "inicio": 2.763,
+   "fim": 3.088
+  },
+  {
+   "palavra": "produto",
+   "inicio": 3.087,
+   "fim": 3.638
+  },
+  {
+   "palavra": "Quatro",
+   "inicio": 3.975,
+   "fim": 4.312
+  },
+  {
+   "palavra": "modelos",
+   "inicio": 4.312,
+   "fim": 4.763
+  },
+  {
+   "palavra": "de",
+   "inicio": 4.763,
+   "fim": 4.85
+  },
+  {
+   "palavra": "previsão",
+   "inicio": 4.85,
+   "fim": 5.4
+  },
+  {
+   "palavra": "competem",
+   "inicio": 5.4,
+   "fim": 6.062
+  },
+  {
+   "palavra": "entre",
+   "inicio": 6.062,
+   "fim": 6.312
+  },
+  {
+   "palavra": "si",
+   "inicio": 6.312,
+   "fim": 6.65
+  },
+  {
+   "palavra": "e",
+   "inicio": 6.888,
+   "fim": 6.975
+  },
+  {
+   "palavra": "vence",
+   "inicio": 6.975,
+   "fim": 7.375
+  },
+  {
+   "palavra": "o",
+   "inicio": 7.375,
+   "fim": 7.4
+  },
+  {
+   "palavra": "que",
+   "inicio": 7.4,
+   "fim": 7.488
+  },
+  {
+   "palavra": "mais",
+   "inicio": 7.487,
+   "fim": 7.688
+  },
+  {
+   "palavra": "acerta",
+   "inicio": 7.688,
+   "fim": 8.312
+  },
+  {
+   "palavra": "Assim",
+   "inicio": 8.65,
+   "fim": 9.025
+  },
+  {
+   "palavra": "você",
+   "inicio": 9.025,
+   "fim": 9.25
+  },
+  {
+   "palavra": "sabe",
+   "inicio": 9.25,
+   "fim": 9.662
+  },
+  {
+   "palavra": "quando",
+   "inicio": 9.662,
+   "fim": 9.912
+  },
+  {
+   "palavra": "cada",
+   "inicio": 9.912,
+   "fim": 10.175
+  },
+  {
+   "palavra": "produto",
+   "inicio": 10.175,
+   "fim": 10.588
+  },
+  {
+   "palavra": "vai",
+   "inicio": 10.588,
+   "fim": 10.738
+  },
+  {
+   "palavra": "acabar",
+   "inicio": 10.738,
+   "fim": 11.25
+  },
+  {
+   "palavra": "e",
+   "inicio": 11.25,
+   "fim": 11.325
+  },
+  {
+   "palavra": "quanto",
+   "inicio": 11.325,
+   "fim": 11.637
+  },
+  {
+   "palavra": "precisa",
+   "inicio": 11.637,
+   "fim": 12.062
+  },
+  {
+   "palavra": "comprar",
+   "inicio": 12.062,
+   "fim": 12.488
+  }
+ ]
+}

@@ -13,6 +13,10 @@ correspondente. Planos futuros ficam em [docs/roadmap.md](docs/roadmap.md).
 - **Cenas 10 a 14** (parte 2, "como enviar a planilha"): formato do arquivo, as quatro tabelas e o que cada uma
   libera, os quatro passos do app com a dica da planilha de exemplo, privacidade e tela final. Com isso as 14 cenas
   estão prontas; faltam a narração e a trilha.
+- **Versão narrada em `video-narrado/`** (cópia de `video/`, que segue intacta e sem áudio): narração com voz
+  neural feminina (`pt-BR-ThalitaMultilingualNeural`, via `edge-tts`), trilha ambiente composta por código e mais
+  baixa durante a fala, e marcos das cenas alinhados às palavras da narração. Render final de 3 min 11 s nos
+  formatos horizontal e vertical.
 
 ### Página inicial
 - **Cursor-alvo sempre branco** (`8944154`): deixou de ficar verde ao travar num elemento

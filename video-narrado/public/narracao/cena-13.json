@@ -1,0 +1,266 @@
+{
+ "texto": "No app, são quatro passos. Envie os arquivos. Confira as colunas que reconhecemos e corrija se precisar. Defina os limites de alerta e excesso do seu estoque, ou use o nosso padrão. E revise a limpeza antes de ver a análise. Na dúvida, baixe a planilha de exemplo e use como modelo.",
+ "fala": 18.925,
+ "palavras": [
+  {
+   "palavra": "No",
+   "inicio": 0.05,
+   "fim": 0.237
+  },
+  {
+   "palavra": "app",
+   "inicio": 0.237,
+   "fim": 0.55
+  },
+  {
+   "palavra": "são",
+   "inicio": 0.775,
+   "fim": 1.038
+  },
+  {
+   "palavra": "quatro",
+   "inicio": 1.038,
+   "fim": 1.463
+  },
+  {
+   "palavra": "passos",
+   "inicio": 1.462,
+   "fim": 2.025
+  },
+  {
+   "palavra": "Envie",
+   "inicio": 2.362,
+   "fim": 2.862
+  },
+  {
+   "palavra": "os",
+   "inicio": 2.862,
+   "fim": 2.9
+  },
+  {
+   "palavra": "arquivos",
+   "inicio": 2.9,
+   "fim": 3.65
+  },
+  {
+   "palavra": "Confira",
+   "inicio": 4.013,
+   "fim": 4.45
+  },
+  {
+   "palavra": "as",
+   "inicio": 4.45,
+   "fim": 4.538
+  },
+  {
+   "palavra": "colunas",
+   "inicio": 4.537,
+   "fim": 5.05
+  },
+  {
+   "palavra": "que",
+   "inicio": 5.05,
+   "fim": 5.162
+  },
+  {
+   "palavra": "reconhecemos",
+   "inicio": 5.162,
+   "fim": 5.938
+  },
+  {
+   "palavra": "e",
+   "inicio": 5.938,
+   "fim": 6.075
+  },
+  {
+   "palavra": "corrija",
+   "inicio": 6.075,
+   "fim": 6.55
+  },
+  {
+   "palavra": "se",
+   "inicio": 6.55,
+   "fim": 6.675
+  },
+  {
+   "palavra": "precisar",
+   "inicio": 6.675,
+   "fim": 7.175
+  },
+  {
+   "palavra": "Defina",
+   "inicio": 7.525,
+   "fim": 7.975
+  },
+  {
+   "palavra": "os",
+   "inicio": 7.975,
+   "fim": 8.05
+  },
+  {
+   "palavra": "limites",
+   "inicio": 8.05,
+   "fim": 8.575
+  },
+  {
+   "palavra": "de",
+   "inicio": 8.575,
+   "fim": 8.662
+  },
+  {
+   "palavra": "alerta",
+   "inicio": 8.662,
+   "fim": 9.262
+  },
+  {
+   "palavra": "e",
+   "inicio": 9.262,
+   "fim": 9.35
+  },
+  {
+   "palavra": "excesso",
+   "inicio": 9.35,
+   "fim": 9.838
+  },
+  {
+   "palavra": "do",
+   "inicio": 9.838,
+   "fim": 9.9
+  },
+  {
+   "palavra": "seu",
+   "inicio": 9.9,
+   "fim": 10.088
+  },
+  {
+   "palavra": "estoque",
+   "inicio": 10.088,
+   "fim": 10.575
+  },
+  {
+   "palavra": "ou",
+   "inicio": 10.762,
+   "fim": 11.075
+  },
+  {
+   "palavra": "use",
+   "inicio": 11.075,
+   "fim": 11.3
+  },
+  {
+   "palavra": "o",
+   "inicio": 11.3,
+   "fim": 11.312
+  },
+  {
+   "palavra": "nosso",
+   "inicio": 11.312,
+   "fim": 11.562
+  },
+  {
+   "palavra": "padrão",
+   "inicio": 11.562,
+   "fim": 12.0
+  },
+  {
+   "palavra": "E",
+   "inicio": 12.35,
+   "fim": 12.463
+  },
+  {
+   "palavra": "revise",
+   "inicio": 12.463,
+   "fim": 12.963
+  },
+  {
+   "palavra": "a",
+   "inicio": 12.963,
+   "fim": 12.988
+  },
+  {
+   "palavra": "limpeza",
+   "inicio": 12.988,
+   "fim": 13.675
+  },
+  {
+   "palavra": "antes",
+   "inicio": 13.675,
+   "fim": 14.138
+  },
+  {
+   "palavra": "de",
+   "inicio": 14.137,
+   "fim": 14.237
+  },
+  {
+   "palavra": "ver",
+   "inicio": 14.238,
+   "fim": 14.413
+  },
+  {
+   "palavra": "a",
+   "inicio": 14.412,
+   "fim": 14.5
+  },
+  {
+   "palavra": "análise",
+   "inicio": 14.5,
+   "fim": 15.062
+  },
+  {
+   "palavra": "Na",
+   "inicio": 15.4,
+   "fim": 15.625
+  },
+  {
+   "palavra": "dúvida",
+   "inicio": 15.625,
+   "fim": 16.062
+  },
+  {
+   "palavra": "baixe",
+   "inicio": 16.337,
+   "fim": 16.637
+  },
+  {
+   "palavra": "a",
+   "inicio": 16.637,
+   "fim": 16.675
+  },
+  {
+   "palavra": "planilha",
+   "inicio": 16.675,
+   "fim": 17.088
+  },
+  {
+   "palavra": "de",
+   "inicio": 17.087,
+   "fim": 17.175
+  },
+  {
+   "palavra": "exemplo",
+   "inicio": 17.175,
+   "fim": 17.85
+  },
+  {
+   "palavra": "e",
+   "inicio": 17.85,
+   "fim": 18.0
+  },
+  {
+   "palavra": "use",
+   "inicio": 18.0,
+   "fim": 18.225
+  },
+  {
+   "palavra": "como",
+   "inicio": 18.225,
+   "fim": 18.425
+  },
+  {
+   "palavra": "modelo",
+   "inicio": 18.425,
+   "fim": 18.925
+  }
+ ]
+}

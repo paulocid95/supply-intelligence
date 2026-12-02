@@ -1,0 +1,41 @@
+{
+ "texto": "Agora, veja como enviar a sua planilha.",
+ "fala": 2.712,
+ "palavras": [
+  {
+   "palavra": "Agora",
+   "inicio": 0.05,
+   "fim": 0.575
+  },
+  {
+   "palavra": "veja",
+   "inicio": 0.9,
+   "fim": 1.188
+  },
+  {
+   "palavra": "como",
+   "inicio": 1.188,
+   "fim": 1.413
+  },
+  {
+   "palavra": "enviar",
+   "inicio": 1.413,
+   "fim": 1.875
+  },
+  {
+   "palavra": "a",
+   "inicio": 1.875,
+   "fim": 1.925
+  },
+  {
+   "palavra": "sua",
+   "inicio": 1.925,
+   "fim": 2.15
+  },
+  {
+   "palavra": "planilha",
+   "inicio": 2.15,
+   "fim": 2.712
+  }
+ ]
+}

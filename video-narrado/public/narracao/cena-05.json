@@ -1,0 +1,156 @@
+{
+ "texto": "Na visão geral, você vê na hora quantos produtos tem, quanto dinheiro está parado no estoque e o que está acabando, com alerta de ruptura para agir antes de faltar.",
+ "fala": 8.975,
+ "palavras": [
+  {
+   "palavra": "Na",
+   "inicio": 0.05,
+   "fim": 0.2
+  },
+  {
+   "palavra": "visão",
+   "inicio": 0.2,
+   "fim": 0.487
+  },
+  {
+   "palavra": "geral",
+   "inicio": 0.487,
+   "fim": 0.887
+  },
+  {
+   "palavra": "você",
+   "inicio": 1.163,
+   "fim": 1.4
+  },
+  {
+   "palavra": "vê",
+   "inicio": 1.4,
+   "fim": 1.537
+  },
+  {
+   "palavra": "na",
+   "inicio": 1.538,
+   "fim": 1.713
+  },
+  {
+   "palavra": "hora",
+   "inicio": 1.712,
+   "fim": 1.987
+  },
+  {
+   "palavra": "quantos",
+   "inicio": 1.988,
+   "fim": 2.35
+  },
+  {
+   "palavra": "produtos",
+   "inicio": 2.35,
+   "fim": 2.888
+  },
+  {
+   "palavra": "tem",
+   "inicio": 2.888,
+   "fim": 3.213
+  },
+  {
+   "palavra": "quanto",
+   "inicio": 3.375,
+   "fim": 3.625
+  },
+  {
+   "palavra": "dinheiro",
+   "inicio": 3.625,
+   "fim": 4.0
+  },
+  {
+   "palavra": "está",
+   "inicio": 4.0,
+   "fim": 4.162
+  },
+  {
+   "palavra": "parado",
+   "inicio": 4.162,
+   "fim": 4.55
+  },
+  {
+   "palavra": "no",
+   "inicio": 4.55,
+   "fim": 4.638
+  },
+  {
+   "palavra": "estoque",
+   "inicio": 4.638,
+   "fim": 5.275
+  },
+  {
+   "palavra": "e",
+   "inicio": 5.275,
+   "fim": 5.363
+  },
+  {
+   "palavra": "o",
+   "inicio": 5.362,
+   "fim": 5.412
+  },
+  {
+   "palavra": "que",
+   "inicio": 5.412,
+   "fim": 5.475
+  },
+  {
+   "palavra": "está",
+   "inicio": 5.475,
+   "fim": 5.675
+  },
+  {
+   "palavra": "acabando",
+   "inicio": 5.675,
+   "fim": 6.263
+  },
+  {
+   "palavra": "com",
+   "inicio": 6.375,
+   "fim": 6.5
+  },
+  {
+   "palavra": "alerta",
+   "inicio": 6.5,
+   "fim": 6.9
+  },
+  {
+   "palavra": "de",
+   "inicio": 6.9,
+   "fim": 6.975
+  },
+  {
+   "palavra": "ruptura",
+   "inicio": 6.975,
+   "fim": 7.6
+  },
+  {
+   "palavra": "para",
+   "inicio": 7.6,
+   "fim": 7.775
+  },
+  {
+   "palavra": "agir",
+   "inicio": 7.775,
+   "fim": 8.075
+  },
+  {
+   "palavra": "antes",
+   "inicio": 8.075,
+   "fim": 8.438
+  },
+  {
+   "palavra": "de",
+   "inicio": 8.438,
+   "fim": 8.55
+  },
+  {
+   "palavra": "faltar",
+   "inicio": 8.55,
+   "fim": 8.975
+  }
+ ]
+}

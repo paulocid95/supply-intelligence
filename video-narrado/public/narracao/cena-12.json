@@ -1,0 +1,281 @@
+{
+ "texto": "A única tabela obrigatória é a de estoque, com produto, quantidade e preço. As outras são opcionais e liberam mais análises: cotações, com fornecedor e preço, liberam a comparação de fornecedores. Ocorrências, com fornecedor, tipo e data, liberam o ranking de risco. E vendas, com data, produto e quantidade vendida, liberam a previsão de demanda.",
+ "fala": 23.312,
+ "palavras": [
+  {
+   "palavra": "A",
+   "inicio": 0.05,
+   "fim": 0.2
+  },
+  {
+   "palavra": "única",
+   "inicio": 0.2,
+   "fim": 0.55
+  },
+  {
+   "palavra": "tabela",
+   "inicio": 0.55,
+   "fim": 0.875
+  },
+  {
+   "palavra": "obrigatória",
+   "inicio": 0.875,
+   "fim": 1.688
+  },
+  {
+   "palavra": "é",
+   "inicio": 1.688,
+   "fim": 1.825
+  },
+  {
+   "palavra": "a",
+   "inicio": 1.825,
+   "fim": 1.912
+  },
+  {
+   "palavra": "de",
+   "inicio": 1.913,
+   "fim": 2.013
+  },
+  {
+   "palavra": "estoque",
+   "inicio": 2.013,
+   "fim": 2.55
+  },
+  {
+   "palavra": "com",
+   "inicio": 2.7,
+   "fim": 2.863
+  },
+  {
+   "palavra": "produto",
+   "inicio": 2.862,
+   "fim": 3.462
+  },
+  {
+   "palavra": "quantidade",
+   "inicio": 3.562,
+   "fim": 4.438
+  },
+  {
+   "palavra": "e",
+   "inicio": 4.438,
+   "fim": 4.513
+  },
+  {
+   "palavra": "preço",
+   "inicio": 4.513,
+   "fim": 5.0
+  },
+  {
+   "palavra": "As",
+   "inicio": 5.35,
+   "fim": 5.462
+  },
+  {
+   "palavra": "outras",
+   "inicio": 5.463,
+   "fim": 5.913
+  },
+  {
+   "palavra": "são",
+   "inicio": 5.912,
+   "fim": 6.05
+  },
+  {
+   "palavra": "opcionais",
+   "inicio": 6.05,
+   "fim": 6.712
+  },
+  {
+   "palavra": "e",
+   "inicio": 6.713,
+   "fim": 6.812
+  },
+  {
+   "palavra": "liberam",
+   "inicio": 6.812,
+   "fim": 7.237
+  },
+  {
+   "palavra": "mais",
+   "inicio": 7.237,
+   "fim": 7.45
+  },
+  {
+   "palavra": "análises",
+   "inicio": 7.45,
+   "fim": 8.125
+  },
+  {
+   "palavra": "cotações",
+   "inicio": 8.363,
+   "fim": 9.125
+  },
+  {
+   "palavra": "com",
+   "inicio": 9.262,
+   "fim": 9.387
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 9.387,
+   "fim": 10.112
+  },
+  {
+   "palavra": "e",
+   "inicio": 10.113,
+   "fim": 10.15
+  },
+  {
+   "palavra": "preço",
+   "inicio": 10.15,
+   "fim": 10.625
+  },
+  {
+   "palavra": "liberam",
+   "inicio": 10.812,
+   "fim": 11.3
+  },
+  {
+   "palavra": "a",
+   "inicio": 11.3,
+   "fim": 11.338
+  },
+  {
+   "palavra": "comparação",
+   "inicio": 11.338,
+   "fim": 11.925
+  },
+  {
+   "palavra": "de",
+   "inicio": 11.925,
+   "fim": 12.0
+  },
+  {
+   "palavra": "fornecedores",
+   "inicio": 12.0,
+   "fim": 12.9
+  },
+  {
+   "palavra": "Ocorrências",
+   "inicio": 13.25,
+   "fim": 14.075
+  },
+  {
+   "palavra": "com",
+   "inicio": 14.213,
+   "fim": 14.35
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 14.35,
+   "fim": 15.088
+  },
+  {
+   "palavra": "tipo",
+   "inicio": 15.363,
+   "fim": 15.65
+  },
+  {
+   "palavra": "e",
+   "inicio": 15.65,
+   "fim": 15.7
+  },
+  {
+   "palavra": "data",
+   "inicio": 15.7,
+   "fim": 16.125
+  },
+  {
+   "palavra": "liberam",
+   "inicio": 16.375,
+   "fim": 16.913
+  },
+  {
+   "palavra": "o",
+   "inicio": 16.913,
+   "fim": 16.95
+  },
+  {
+   "palavra": "ranking",
+   "inicio": 16.95,
+   "fim": 17.363
+  },
+  {
+   "palavra": "de",
+   "inicio": 17.363,
+   "fim": 17.463
+  },
+  {
+   "palavra": "risco",
+   "inicio": 17.462,
+   "fim": 17.912
+  },
+  {
+   "palavra": "E",
+   "inicio": 18.262,
+   "fim": 18.363
+  },
+  {
+   "palavra": "vendas",
+   "inicio": 18.363,
+   "fim": 18.913
+  },
+  {
+   "palavra": "com",
+   "inicio": 19.05,
+   "fim": 19.238
+  },
+  {
+   "palavra": "data",
+   "inicio": 19.238,
+   "fim": 19.7
+  },
+  {
+   "palavra": "produto",
+   "inicio": 19.837,
+   "fim": 20.4
+  },
+  {
+   "palavra": "e",
+   "inicio": 20.4,
+   "fim": 20.45
+  },
+  {
+   "palavra": "quantidade",
+   "inicio": 20.45,
+   "fim": 20.962
+  },
+  {
+   "palavra": "vendida",
+   "inicio": 20.962,
+   "fim": 21.487
+  },
+  {
+   "palavra": "liberam",
+   "inicio": 21.725,
+   "fim": 22.188
+  },
+  {
+   "palavra": "a",
+   "inicio": 22.188,
+   "fim": 22.225
+  },
+  {
+   "palavra": "previsão",
+   "inicio": 22.225,
+   "fim": 22.738
+  },
+  {
+   "palavra": "de",
+   "inicio": 22.738,
+   "fim": 22.825
+  },
+  {
+   "palavra": "demanda",
+   "inicio": 22.825,
+   "fim": 23.312
+  }
+ ]
+}

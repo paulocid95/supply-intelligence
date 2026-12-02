@@ -1,0 +1,111 @@
+{
+ "texto": "Aí é só gerar o pedido de compra: uma planilha em Excel com uma aba para cada fornecedor, pronta para enviar.",
+ "fala": 6.2,
+ "palavras": [
+  {
+   "palavra": "Aí",
+   "inicio": 0.05,
+   "fim": 0.35
+  },
+  {
+   "palavra": "é",
+   "inicio": 0.35,
+   "fim": 0.425
+  },
+  {
+   "palavra": "só",
+   "inicio": 0.425,
+   "fim": 0.625
+  },
+  {
+   "palavra": "gerar",
+   "inicio": 0.625,
+   "fim": 0.963
+  },
+  {
+   "palavra": "o",
+   "inicio": 0.963,
+   "fim": 1.0
+  },
+  {
+   "palavra": "pedido",
+   "inicio": 1.0,
+   "fim": 1.325
+  },
+  {
+   "palavra": "de",
+   "inicio": 1.325,
+   "fim": 1.438
+  },
+  {
+   "palavra": "compra",
+   "inicio": 1.438,
+   "fim": 1.837
+  },
+  {
+   "palavra": "uma",
+   "inicio": 2.087,
+   "fim": 2.225
+  },
+  {
+   "palavra": "planilha",
+   "inicio": 2.225,
+   "fim": 2.65
+  },
+  {
+   "palavra": "em",
+   "inicio": 2.65,
+   "fim": 2.775
+  },
+  {
+   "palavra": "Excel",
+   "inicio": 2.775,
+   "fim": 3.262
+  },
+  {
+   "palavra": "com",
+   "inicio": 3.263,
+   "fim": 3.413
+  },
+  {
+   "palavra": "uma",
+   "inicio": 3.413,
+   "fim": 3.525
+  },
+  {
+   "palavra": "aba",
+   "inicio": 3.525,
+   "fim": 3.913
+  },
+  {
+   "palavra": "para",
+   "inicio": 3.913,
+   "fim": 4.125
+  },
+  {
+   "palavra": "cada",
+   "inicio": 4.125,
+   "fim": 4.45
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 4.45,
+   "fim": 5.15
+  },
+  {
+   "palavra": "pronta",
+   "inicio": 5.3,
+   "fim": 5.65
+  },
+  {
+   "palavra": "para",
+   "inicio": 5.65,
+   "fim": 5.8
+  },
+  {
+   "palavra": "enviar",
+   "inicio": 5.8,
+   "fim": 6.2
+  }
+ ]
+}

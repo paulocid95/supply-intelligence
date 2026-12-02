@@ -1,0 +1,121 @@
+{
+ "texto": "Sua planilha de estoque é assim? Preço escrito de três jeitos, fornecedor com cinco nomes diferentes, linha de total no meio dos dados...",
+ "fala": 8.438,
+ "palavras": [
+  {
+   "palavra": "Sua",
+   "inicio": 0.05,
+   "fim": 0.312
+  },
+  {
+   "palavra": "planilha",
+   "inicio": 0.312,
+   "fim": 0.825
+  },
+  {
+   "palavra": "de",
+   "inicio": 0.825,
+   "fim": 0.9
+  },
+  {
+   "palavra": "estoque",
+   "inicio": 0.9,
+   "fim": 1.337
+  },
+  {
+   "palavra": "é",
+   "inicio": 1.337,
+   "fim": 1.387
+  },
+  {
+   "palavra": "assim",
+   "inicio": 1.387,
+   "fim": 1.812
+  },
+  {
+   "palavra": "Preço",
+   "inicio": 2.15,
+   "fim": 2.45
+  },
+  {
+   "palavra": "escrito",
+   "inicio": 2.45,
+   "fim": 2.95
+  },
+  {
+   "palavra": "de",
+   "inicio": 2.95,
+   "fim": 3.088
+  },
+  {
+   "palavra": "três",
+   "inicio": 3.087,
+   "fim": 3.375
+  },
+  {
+   "palavra": "jeitos",
+   "inicio": 3.375,
+   "fim": 3.875
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 4.075,
+   "fim": 4.713
+  },
+  {
+   "palavra": "com",
+   "inicio": 4.713,
+   "fim": 4.925
+  },
+  {
+   "palavra": "cinco",
+   "inicio": 4.925,
+   "fim": 5.325
+  },
+  {
+   "palavra": "nomes",
+   "inicio": 5.325,
+   "fim": 5.625
+  },
+  {
+   "palavra": "diferentes",
+   "inicio": 5.625,
+   "fim": 6.325
+  },
+  {
+   "palavra": "linha",
+   "inicio": 6.575,
+   "fim": 6.875
+  },
+  {
+   "palavra": "de",
+   "inicio": 6.875,
+   "fim": 7.0
+  },
+  {
+   "palavra": "total",
+   "inicio": 7.0,
+   "fim": 7.438
+  },
+  {
+   "palavra": "no",
+   "inicio": 7.438,
+   "fim": 7.537
+  },
+  {
+   "palavra": "meio",
+   "inicio": 7.537,
+   "fim": 7.8
+  },
+  {
+   "palavra": "dos",
+   "inicio": 7.8,
+   "fim": 7.95
+  },
+  {
+   "palavra": "dados",
+   "inicio": 7.95,
+   "fim": 8.438
+  }
+ ]
+}

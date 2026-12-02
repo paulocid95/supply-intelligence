@@ -1,0 +1,116 @@
+{
+ "texto": "E se tiver qualquer dúvida, é só perguntar para o assistente de inteligência artificial, que responde com base nos seus próprios dados.",
+ "fala": 7.3,
+ "palavras": [
+  {
+   "palavra": "E",
+   "inicio": 0.05,
+   "fim": 0.1
+  },
+  {
+   "palavra": "se",
+   "inicio": 0.1,
+   "fim": 0.2
+  },
+  {
+   "palavra": "tiver",
+   "inicio": 0.2,
+   "fim": 0.487
+  },
+  {
+   "palavra": "qualquer",
+   "inicio": 0.487,
+   "fim": 0.95
+  },
+  {
+   "palavra": "dúvida",
+   "inicio": 0.95,
+   "fim": 1.4
+  },
+  {
+   "palavra": "é",
+   "inicio": 1.625,
+   "fim": 1.688
+  },
+  {
+   "palavra": "só",
+   "inicio": 1.688,
+   "fim": 1.887
+  },
+  {
+   "palavra": "perguntar",
+   "inicio": 1.887,
+   "fim": 2.475
+  },
+  {
+   "palavra": "para",
+   "inicio": 2.475,
+   "fim": 2.625
+  },
+  {
+   "palavra": "o",
+   "inicio": 2.625,
+   "fim": 2.65
+  },
+  {
+   "palavra": "assistente",
+   "inicio": 2.65,
+   "fim": 3.312
+  },
+  {
+   "palavra": "de",
+   "inicio": 3.312,
+   "fim": 3.388
+  },
+  {
+   "palavra": "inteligência",
+   "inicio": 3.388,
+   "fim": 3.988
+  },
+  {
+   "palavra": "artificial",
+   "inicio": 3.987,
+   "fim": 4.662
+  },
+  {
+   "palavra": "que",
+   "inicio": 4.825,
+   "fim": 4.9
+  },
+  {
+   "palavra": "responde",
+   "inicio": 4.9,
+   "fim": 5.425
+  },
+  {
+   "palavra": "com",
+   "inicio": 5.425,
+   "fim": 5.612
+  },
+  {
+   "palavra": "base",
+   "inicio": 5.612,
+   "fim": 6.025
+  },
+  {
+   "palavra": "nos",
+   "inicio": 6.025,
+   "fim": 6.15
+  },
+  {
+   "palavra": "seus",
+   "inicio": 6.15,
+   "fim": 6.363
+  },
+  {
+   "palavra": "próprios",
+   "inicio": 6.362,
+   "fim": 6.812
+  },
+  {
+   "palavra": "dados",
+   "inicio": 6.812,
+   "fim": 7.3
+  }
+ ]
+}

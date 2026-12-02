@@ -1,0 +1,236 @@
+{
+ "texto": "Primeiro, a higienização. O sistema reconhece as colunas mesmo com nomes diferentes, corrige preços, quantidades e datas, e junta os nomes repetidos de um mesmo fornecedor. Quando fica em dúvida, ele pergunta para você. E no final mostra um relatório com tudo o que foi corrigido.",
+ "fala": 17.525,
+ "palavras": [
+  {
+   "palavra": "Primeiro",
+   "inicio": 0.062,
+   "fim": 0.675
+  },
+  {
+   "palavra": "a",
+   "inicio": 0.85,
+   "fim": 1.062
+  },
+  {
+   "palavra": "higienização",
+   "inicio": 1.062,
+   "fim": 2.038
+  },
+  {
+   "palavra": "O",
+   "inicio": 2.375,
+   "fim": 2.438
+  },
+  {
+   "palavra": "sistema",
+   "inicio": 2.438,
+   "fim": 2.938
+  },
+  {
+   "palavra": "reconhece",
+   "inicio": 2.938,
+   "fim": 3.475
+  },
+  {
+   "palavra": "as",
+   "inicio": 3.475,
+   "fim": 3.55
+  },
+  {
+   "palavra": "colunas",
+   "inicio": 3.55,
+   "fim": 3.975
+  },
+  {
+   "palavra": "mesmo",
+   "inicio": 3.975,
+   "fim": 4.425
+  },
+  {
+   "palavra": "com",
+   "inicio": 4.425,
+   "fim": 4.587
+  },
+  {
+   "palavra": "nomes",
+   "inicio": 4.588,
+   "fim": 4.938
+  },
+  {
+   "palavra": "diferentes",
+   "inicio": 4.938,
+   "fim": 5.675
+  },
+  {
+   "palavra": "corrige",
+   "inicio": 5.812,
+   "fim": 6.175
+  },
+  {
+   "palavra": "preços",
+   "inicio": 6.175,
+   "fim": 6.725
+  },
+  {
+   "palavra": "quantidades",
+   "inicio": 6.875,
+   "fim": 7.513
+  },
+  {
+   "palavra": "e",
+   "inicio": 7.513,
+   "fim": 7.663
+  },
+  {
+   "palavra": "datas",
+   "inicio": 7.662,
+   "fim": 8.125
+  },
+  {
+   "palavra": "e",
+   "inicio": 8.325,
+   "fim": 8.387
+  },
+  {
+   "palavra": "junta",
+   "inicio": 8.387,
+   "fim": 8.875
+  },
+  {
+   "palavra": "os",
+   "inicio": 8.875,
+   "fim": 8.963
+  },
+  {
+   "palavra": "nomes",
+   "inicio": 8.963,
+   "fim": 9.263
+  },
+  {
+   "palavra": "repetidos",
+   "inicio": 9.262,
+   "fim": 9.95
+  },
+  {
+   "palavra": "de",
+   "inicio": 9.95,
+   "fim": 10.062
+  },
+  {
+   "palavra": "um",
+   "inicio": 10.062,
+   "fim": 10.125
+  },
+  {
+   "palavra": "mesmo",
+   "inicio": 10.125,
+   "fim": 10.425
+  },
+  {
+   "palavra": "fornecedor",
+   "inicio": 10.425,
+   "fim": 11.1
+  },
+  {
+   "palavra": "Quando",
+   "inicio": 11.45,
+   "fim": 11.7
+  },
+  {
+   "palavra": "fica",
+   "inicio": 11.7,
+   "fim": 11.962
+  },
+  {
+   "palavra": "em",
+   "inicio": 11.963,
+   "fim": 12.088
+  },
+  {
+   "palavra": "dúvida",
+   "inicio": 12.088,
+   "fim": 12.55
+  },
+  {
+   "palavra": "ele",
+   "inicio": 12.762,
+   "fim": 12.9
+  },
+  {
+   "palavra": "pergunta",
+   "inicio": 12.9,
+   "fim": 13.488
+  },
+  {
+   "palavra": "para",
+   "inicio": 13.488,
+   "fim": 13.638
+  },
+  {
+   "palavra": "você",
+   "inicio": 13.637,
+   "fim": 14.037
+  },
+  {
+   "palavra": "E",
+   "inicio": 14.375,
+   "fim": 14.45
+  },
+  {
+   "palavra": "no",
+   "inicio": 14.45,
+   "fim": 14.55
+  },
+  {
+   "palavra": "final",
+   "inicio": 14.55,
+   "fim": 14.975
+  },
+  {
+   "palavra": "mostra",
+   "inicio": 14.975,
+   "fim": 15.3
+  },
+  {
+   "palavra": "um",
+   "inicio": 15.3,
+   "fim": 15.338
+  },
+  {
+   "palavra": "relatório",
+   "inicio": 15.338,
+   "fim": 15.963
+  },
+  {
+   "palavra": "com",
+   "inicio": 15.963,
+   "fim": 16.238
+  },
+  {
+   "palavra": "tudo",
+   "inicio": 16.238,
+   "fim": 16.575
+  },
+  {
+   "palavra": "o",
+   "inicio": 16.575,
+   "fim": 16.6
+  },
+  {
+   "palavra": "que",
+   "inicio": 16.6,
+   "fim": 16.713
+  },
+  {
+   "palavra": "foi",
+   "inicio": 16.712,
+   "fim": 16.875
+  },
+  {
+   "palavra": "corrigido",
+   "inicio": 16.875,
+   "fim": 17.525
+  }
+ ]
+}

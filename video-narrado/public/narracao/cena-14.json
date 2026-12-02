@@ -1,0 +1,101 @@
+{
+ "texto": "E fique tranquilo: seus dados ficam só na sua sessão e nada é gravado. Experimente agora o Supply Intelligence.",
+ "fala": 7.2,
+ "palavras": [
+  {
+   "palavra": "E",
+   "inicio": 0.05,
+   "fim": 0.138
+  },
+  {
+   "palavra": "fique",
+   "inicio": 0.138,
+   "fim": 0.425
+  },
+  {
+   "palavra": "tranquilo",
+   "inicio": 0.425,
+   "fim": 0.938
+  },
+  {
+   "palavra": "seus",
+   "inicio": 1.188,
+   "fim": 1.375
+  },
+  {
+   "palavra": "dados",
+   "inicio": 1.375,
+   "fim": 1.788
+  },
+  {
+   "palavra": "ficam",
+   "inicio": 1.788,
+   "fim": 2.087
+  },
+  {
+   "palavra": "só",
+   "inicio": 2.087,
+   "fim": 2.375
+  },
+  {
+   "palavra": "na",
+   "inicio": 2.375,
+   "fim": 2.475
+  },
+  {
+   "palavra": "sua",
+   "inicio": 2.475,
+   "fim": 2.663
+  },
+  {
+   "palavra": "sessão",
+   "inicio": 2.663,
+   "fim": 3.25
+  },
+  {
+   "palavra": "e",
+   "inicio": 3.25,
+   "fim": 3.312
+  },
+  {
+   "palavra": "nada",
+   "inicio": 3.312,
+   "fim": 3.663
+  },
+  {
+   "palavra": "é",
+   "inicio": 3.663,
+   "fim": 3.7
+  },
+  {
+   "palavra": "gravado",
+   "inicio": 3.7,
+   "fim": 4.275
+  },
+  {
+   "palavra": "Experimente",
+   "inicio": 4.625,
+   "fim": 5.287
+  },
+  {
+   "palavra": "agora",
+   "inicio": 5.287,
+   "fim": 5.587
+  },
+  {
+   "palavra": "o",
+   "inicio": 5.588,
+   "fim": 5.625
+  },
+  {
+   "palavra": "Supply",
+   "inicio": 5.625,
+   "fim": 6.188
+  },
+  {
+   "palavra": "Intelligence",
+   "inicio": 6.188,
+   "fim": 7.2
+  }
+ ]
+}

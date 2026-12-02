@@ -67,7 +67,6 @@ FUNDO = """
 <div id="si-fundo">
   <canvas id="si-rede"></canvas>
   <div class="si-blob si-b1"></div><div class="si-blob si-b2"></div><div class="si-blob si-b3"></div>
-  <div id="si-luz"></div>
 </div>
 <script>__JS__</script>
 """
@@ -116,22 +115,22 @@ SECOES = """
     <p class="si-lead">Clique em cada passo para ver em detalhes o que acontece com os seus dados.</p>
   </div>
   <div class="si-passos">
-    <div class="si-card si-passo si-tilt si-rev" data-p="0">
+    <div class="si-card si-passo si-tilt si-rev" data-p="0" data-cursor-label="Ver detalhes">
       <div class="si-ilus"></div>
       <div class="si-num">PASSO 01</div><h3>Envie seus dados</h3>
       <p>Excel ou CSV, do jeito que sai do seu sistema.</p><div class="si-mais">Ver detalhes →</div>
     </div>
-    <div class="si-card si-passo si-tilt si-rev" data-p="1">
+    <div class="si-card si-passo si-tilt si-rev" data-p="1" data-cursor-label="Ver detalhes">
       <div class="si-ilus"></div>
       <div class="si-num">PASSO 02</div><h3>Higienização automática</h3>
       <p>Formatos corrigidos, nomes unificados, duplicados resolvidos.</p><div class="si-mais">Ver detalhes →</div>
     </div>
-    <div class="si-card si-passo si-tilt si-rev" data-p="2">
+    <div class="si-card si-passo si-tilt si-rev" data-p="2" data-cursor-label="Ver detalhes">
       <div class="si-ilus"></div>
       <div class="si-num">PASSO 03</div><h3>Análise inteligente</h3>
       <p>Status do estoque, ranking de fornecedores e melhor compra.</p><div class="si-mais">Ver detalhes →</div>
     </div>
-    <div class="si-card si-passo si-tilt si-rev" data-p="3">
+    <div class="si-card si-passo si-tilt si-rev" data-p="3" data-cursor-label="Ver detalhes">
       <div class="si-ilus"></div>
       <div class="si-num">PASSO 04</div><h3>Pergunte à IA</h3>
       <p>Tire dúvidas em português sobre estoque e fornecedores.</p><div class="si-mais">Ver detalhes →</div>

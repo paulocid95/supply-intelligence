@@ -54,11 +54,150 @@
   }
 
   addEventListener("resize", redimensionar);
-  addEventListener("mousemove", (e) => {
-    mouse.x = e.clientX; mouse.y = e.clientY;
-    const luz = document.getElementById("si-luz");
-    if (luz) { luz.style.left = e.clientX + "px"; luz.style.top = e.clientY + "px"; }
-  });
+  addEventListener("mousemove", (e) => { mouse.x = e.clientX; mouse.y = e.clientY; });
+
+  // ---------------- Cursor-alvo ----------------
+  // Adaptado do TargetCursor (React Bits) para JavaScript puro: a mira gira enquanto o mouse anda e
+  // trava, com cantos em colchete, sobre o que é clicável. Só existe na página inicial e com mouse
+  // (em telas de toque o cursor normal continua).
+  function iniciarCursor() {
+    const fino = matchMedia("(hover: hover) and (pointer: fine)");
+    const ALVOS = ".si-btn, .st-key-si_acoes button, .st-key-si_cta button, .si-passo, .si-fonte:not(.fixo), .si-rodape a";
+    const COR = "#ffffff", COR_ALVO = "#5be0b0";
+    const GIRO = 2, ENCAIXE = 0.2, TAMANHO = 36, CANTO = 12, ESPESSURA = 3, FOLGA = 6, PONTO = 4;
+    const ANGULOS = [0, 90, 180, 270], QUARTO = Math.PI / 2;
+
+    const estilo = document.createElement("style");
+    estilo.textContent = `
+      .si-cursor { position: fixed; inset: 0; z-index: 2147483647; pointer-events: none; mix-blend-mode: difference; }
+      .si-cursor__canto { position: absolute; top: 0; left: 0; box-sizing: border-box; border-style: solid;
+        border-color: var(--si-cursor-cor, #fff); transform-origin: 0 0; will-change: transform;
+        width: ${CANTO}px; height: ${CANTO}px; border-width: ${ESPESSURA}px 0 0 ${ESPESSURA}px; }
+      .si-cursor__ponto { position: absolute; top: 0; left: 0; border-radius: 50%; width: ${PONTO}px; height: ${PONTO}px;
+        background: var(--si-cursor-cor, #fff); will-change: transform; }
+      .si-cursor__rotulo { position: absolute; top: 0; left: 0; color: var(--si-cursor-cor, #fff); font: 500 12px Inter, sans-serif;
+        line-height: 1; white-space: nowrap; opacity: 0; will-change: transform, opacity; }`;
+    const esconde = document.createElement("style");   // esconde a seta do sistema enquanto a mira está ativa
+    document.head.append(estilo, esconde);
+
+    const raiz = document.createElement("div");
+    raiz.className = "si-cursor"; raiz.setAttribute("aria-hidden", "true"); raiz.style.opacity = "0";
+    const cantos = ANGULOS.map(() => raiz.appendChild(Object.assign(document.createElement("span"), { className: "si-cursor__canto" })));
+    const ponto = raiz.appendChild(Object.assign(document.createElement("span"), { className: "si-cursor__ponto" }));
+    const rotulo = raiz.appendChild(Object.assign(document.createElement("span"), { className: "si-cursor__rotulo" }));
+    document.body.appendChild(raiz);
+
+    // Molas amortecidas: cada valor persegue o seu alvo
+    const mola = (s, alvo, rigidez, amortecimento, dt) => {
+      for (let i = 0, h = dt / 2; i < 2; i++) { s.v += (rigidez * (alvo - s.x) - amortecimento * s.v) * h; s.x += s.v * h; }
+    };
+    const m = () => ({ x: 0, v: 0 });
+    const cx = m(), cy = m(), meiaL = m(), meiaA = m(), raio = m(), giro = m(), trava = m(), aperto = m(), presenca = m();
+    const ptr = { x: 0, y: 0, dentro: false, visto: false, apertado: false };
+    let alvo = null, raioAlvo = 0, quarto = 0, velGiro = 0, raf = 0, ultimo = 0, ultimoRotulo = "", ultimaCor = "";
+
+    const naPagina = () => fino.matches && !!document.getElementById("si-fundo");
+    const atualizarSeta = () => {
+      const regra = ptr.dentro ? "html, html * { cursor: none !important; }" : "";
+      if (esconde.textContent !== regra) esconde.textContent = regra;
+    };
+    const procurar = (x, y, el) => (el || document.elementFromPoint(x, y))?.closest?.(ALVOS) || null;
+    const travar = (prox) => {
+      if (prox === alvo) return;
+      alvo = prox;
+      if (alvo) { quarto = Math.round(giro.x / QUARTO); raioAlvo = parseFloat(getComputedStyle(alvo).borderTopLeftRadius) || 0; velGiro = 0; }
+    };
+    const sair = () => { ptr.dentro = false; ptr.apertado = false; travar(null); atualizarSeta(); acordar(); };
+
+    function quadroCursor(agora) {
+      raf = 0;
+      const dt = ultimo ? Math.min(0.05, (agora - ultimo) / 1000) : 1 / 60;
+      ultimo = agora;
+      if (ptr.dentro && !naPagina()) { ptr.dentro = false; travar(null); atualizarSeta(); }   // saiu da página inicial
+      if (alvo && !alvo.isConnected) travar(null);
+
+      const r = alvo ? alvo.getBoundingClientRect() : null;
+      const travado = !!r && ptr.dentro;
+      const w0 = 4.6 / ENCAIXE, k = w0 * w0, c = 2 * 0.62 * w0;
+      mola(presenca, ptr.dentro ? 1 : 0, 260, 32, dt);
+      mola(trava, travado ? 1 : 0, k, 2 * w0, dt);
+      mola(aperto, ptr.apertado ? 1 : 0, 900, 40, dt);
+
+      let gx = ptr.x, gy = ptr.y, gw = TAMANHO / 2, gh = TAMANHO / 2, gr = Math.min(2, CANTO / 4);
+      if (travado) {
+        const mx = r.left + r.width / 2, my = r.top + r.height / 2;
+        gx = mx + (ptr.x - mx) * 0.08; gy = my + (ptr.y - my) * 0.08;   // paralaxe: a mira se inclina para o mouse
+        const impar = Math.abs(quarto) % 2 === 1, w = r.width / 2 + FOLGA, h = r.height / 2 + FOLGA;
+        gw = impar ? h : w; gh = impar ? w : h;
+        gr = Math.min(raioAlvo + FOLGA, CANTO);
+      }
+      if (!ptr.dentro && presenca.x < 0.01) ptr.visto = false;
+      if (!ptr.visto) { cx.x = gx; cy.x = gy; meiaL.x = gw; meiaA.x = gh; ptr.visto = ptr.dentro; }
+
+      const seg = travado ? k : 2200, segC = travado ? c : 2 * Math.sqrt(2200);
+      mola(cx, gx, seg, segC, dt); mola(cy, gy, seg, segC, dt);
+      mola(meiaL, gw, k, c, dt); mola(meiaA, gh, k, c, dt); mola(raio, gr, k, 2 * w0, dt);
+      if (travado) mola(giro, quarto * QUARTO, k, c, dt);
+      else {
+        const vel = GIRO > 0 && !reduz ? (Math.PI * 2) / GIRO : 0;
+        velGiro += (vel - velGiro) * (1 - Math.exp(-dt * 3));
+        giro.v = velGiro; giro.x += velGiro * dt;
+      }
+
+      const aperta = 1 - aperto.x * 0.14, cos = Math.cos(giro.x), sin = Math.sin(giro.x);
+      const w = Math.max(0, meiaL.x) * aperta, h = Math.max(0, meiaA.x) * aperta;
+      const local = [[-w, -h], [w, -h], [w, h], [-w, h]];
+      const rr = Math.max(0, Math.min(raio.x, CANTO)), graus = (giro.x * 180) / Math.PI;
+      let esq = Infinity, topo = Infinity;
+      cantos.forEach((canto, i) => {
+        const [lx, ly] = local[i], x = cx.x + lx * cos - ly * sin, y = cy.x + lx * sin + ly * cos;
+        esq = Math.min(esq, x); topo = Math.min(topo, y);
+        canto.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) rotate(${(ANGULOS[i] + graus).toFixed(2)}deg)`;
+        canto.style.borderTopLeftRadius = `${rr.toFixed(2)}px`;
+      });
+      ponto.style.transform = `translate3d(${ptr.x}px, ${ptr.y}px, 0) translate(-50%, -50%) scale(${(1 - aperto.x * 0.35).toFixed(3)})`;
+
+      const texto = alvo ? alvo.getAttribute("data-cursor-label") || "" : "";
+      if (texto && texto !== ultimoRotulo) rotulo.textContent = texto;
+      if (texto) ultimoRotulo = texto;
+      const mostra = texto ? Math.max(0, Math.min(1, trava.x)) : 0;
+      rotulo.style.transform = `translate3d(${esq.toFixed(2)}px, ${(topo - 8).toFixed(2)}px, 0) translateY(-100%) translateY(${((1 - mostra) * 4).toFixed(2)}px)`;
+      rotulo.style.opacity = mostra.toFixed(3);
+
+      const mistura = Math.round(Math.max(0, Math.min(1, trava.x)) * 100);
+      const cor = mistura ? `color-mix(in oklab, ${COR_ALVO} ${mistura}%, ${COR})` : COR;
+      if (cor !== ultimaCor) { raiz.style.setProperty("--si-cursor-cor", cor); ultimaCor = cor; }
+      raiz.style.opacity = Math.max(0, Math.min(1, presenca.x)).toFixed(3);
+
+      const parado = !ptr.dentro && presenca.x < 0.002 && Math.abs(presenca.v) < 0.002 && Math.abs(trava.x) < 0.002 && Math.abs(aperto.x) < 0.002;
+      const girando = ptr.dentro && !travado && velGiro > 0.0001;
+      const mexendo = Math.abs(cx.v) + Math.abs(cy.v) + Math.abs(meiaL.v) + Math.abs(meiaA.v) + Math.abs(giro.v) > 0.01
+        || Math.abs(gx - cx.x) + Math.abs(gy - cy.x) > 0.05
+        || Math.abs(trava.v) + Math.abs(aperto.v) + Math.abs(presenca.v) > 0.001;
+      if (!parado && (girando || mexendo || travado)) raf = requestAnimationFrame(quadroCursor);
+      else ultimo = 0;
+    }
+    function acordar() { if (!raf) raf = requestAnimationFrame(quadroCursor); }
+
+    addEventListener("pointermove", (e) => {
+      if (e.pointerType && e.pointerType !== "mouse") return;
+      ptr.x = e.clientX; ptr.y = e.clientY;
+      const dentro = naPagina();
+      if (dentro !== ptr.dentro) { ptr.dentro = dentro; atualizarSeta(); }
+      travar(dentro ? procurar(ptr.x, ptr.y, e.target) : null);
+      acordar();
+    }, { passive: true });
+    addEventListener("pointerdown", (e) => {
+      if (e.pointerType && e.pointerType !== "mouse") return;
+      ptr.apertado = true; acordar();
+    }, { passive: true });
+    addEventListener("pointerup", () => { ptr.apertado = false; acordar(); }, { passive: true });
+    addEventListener("scroll", () => { if (ptr.dentro) { travar(procurar(ptr.x, ptr.y)); acordar(); } }, { passive: true, capture: true });
+    document.documentElement.addEventListener("pointerleave", sair);
+    addEventListener("blur", sair);
+    fino.addEventListener("change", sair);
+  }
+  iniciarCursor();
 
   // ---------------- Efeito de clique (onda) e volta ao topo ----------------
   document.addEventListener("click", (e) => {
@@ -162,7 +301,8 @@
     { n: "🛡️ Ranking & Risco", r: [1, 2] }, { n: "📈 Previsão de demanda", r: [3] },
   ];
   function desenharFontes(fEl, lEl) {
-    fEl.innerHTML = FONTES.map((f, i) => `<div class="si-fonte ${f.on ? "on" : ""} ${f.fixo ? "fixo" : ""}" data-i="${i}">
+    fEl.innerHTML = FONTES.map((f, i) => `<div class="si-fonte ${f.on ? "on" : ""} ${f.fixo ? "fixo" : ""}" data-i="${i}"
+      data-cursor-label="${f.on ? "Desligar" : "Ligar"}">
       <div class="si-chk">${f.on ? "✓" : ""}</div><div><h4>${f.n}</h4><p>${f.d}</p></div></div>`).join("");
     const ok = (l) => l.r.every((r) => FONTES[r].on);
     const ativos = LIBERA.filter(ok).length;
